@@ -32,6 +32,111 @@
 
 ---
 
+## Products
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h3>Web Application</h3>
+      <p><sub>PRODUCT</sub></p>
+      <p><b>Convergeni</b></p>
+      <p>A full-stack web platform built with React and PostgreSQL.</p>
+      <p>
+        <img src="https://img.shields.io/badge/React-27272A?style=flat-square&logo=react&logoColor=61DAFB" alt="React">
+        <img src="https://img.shields.io/badge/PostgreSQL-27272A?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL">
+      </p>
+      <p><a href="https://convergeni.com/"><b>Visit convergeni.com &rarr;</b></a></p>
+    </td>
+    <td width="33%" valign="top">
+      <h3>Desktop Applications</h3>
+      <p><sub>PRODUCT</sub></p>
+      <p><b>ScenaLite &nbsp;/&nbsp; TransformLite</b></p>
+      <p>Native, lightweight desktop software built with Rust and Tauri.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Rust-27272A?style=flat-square&logo=rust&logoColor=white" alt="Rust">
+        <img src="https://img.shields.io/badge/Tauri-27272A?style=flat-square&logo=tauri&logoColor=FFC131" alt="Tauri">
+      </p>
+      <p>
+        <a href="https://patriaco.co.uk/software/scenalite"><b>ScenaLite &rarr;</b></a><br>
+        <a href="https://patriaco.co.uk/software/transformlite"><b>TransformLite &rarr;</b></a>
+      </p>
+    </td>
+    <td width="33%" valign="top">
+      <h3>Graph RAG</h3>
+      <p><sub>PLATFORM</sub></p>
+      <p><b>Graph RAG Ecosystem</b></p>
+      <p>Graph-based retrieval-augmented generation on the Azure stack: database, services, Foundry and Static Web Apps.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Azure-27272A?style=flat-square&logo=microsoftazure&logoColor=0078D4" alt="Azure">
+        <img src="https://img.shields.io/badge/Azure%20Foundry-27272A?style=flat-square&logoColor=white" alt="Azure Foundry">
+      </p>
+      <p><a href="https://graphrag.patriaco.co.uk/"><b>Open the demo &rarr;</b></a></p>
+    </td>
+  </tr>
+</table>
+
+<br>
+
+---
+
+## Handbooks
+
+Open-access practitioner handbooks, published on Zenodo with permanent DOIs.
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <p><sub>2026 &nbsp;·&nbsp; ENGLISH</sub></p>
+      <h4>The Forward Deployed Engineer's Handbook</h4>
+      <p><i>From First Customer Signal to Production Impact: Discovering, Building, Deploying and Scaling Enterprise Software and AI.</i></p>
+      <p><sub>Patria, H., &amp; Setiadi, F. &nbsp;·&nbsp; Convergeni by Patria &amp; Co.</sub></p>
+      <p><a href="https://doi.org/10.5281/zenodo.25210594"><img src="https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25210594-27272A?style=flat-square" alt="DOI"></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <p><sub>2026 &nbsp;·&nbsp; ENGLISH</sub></p>
+      <h4>Agentic AI Engineering Handbook</h4>
+      <p><i>A handbook for building AI software and databases.</i></p>
+      <p><sub>Patria, H., &amp; Setiadi, F. &nbsp;·&nbsp; Convergeni by Patria &amp; Co.</sub></p>
+      <p><a href="https://doi.org/10.5281/zenodo.22139547"><img src="https://img.shields.io/badge/DOI-10.5281%2Fzenodo.22139547-27272A?style=flat-square" alt="DOI"></a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p><sub>2026 &nbsp;·&nbsp; ENGLISH</sub></p>
+      <h4>Data Analytics and AI in ESG, Climate Change and Sustainability</h4>
+      <p><i>A practitioner's handbook.</i></p>
+      <p><sub>Patria, H., Muhammad Riandhy Anindika, Y., &amp; Muhammad, Z. &nbsp;·&nbsp; Convergeni by Patria &amp; Co. and PT Artificial Intelligence Indonesia</sub></p>
+      <p><a href="https://doi.org/10.5281/zenodo.23399742"><img src="https://img.shields.io/badge/DOI-10.5281%2Fzenodo.23399742-27272A?style=flat-square" alt="DOI"></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <p><sub>2026 &nbsp;·&nbsp; BAHASA INDONESIA</sub></p>
+      <h4>Handbook Fundamental hingga Terapan Data Science &amp; AI</h4>
+      <p><i>Dari dasar hingga penerapan data science dan kecerdasan buatan.</i></p>
+      <p><sub>Patria, H., &amp; Setiadi, F. &nbsp;·&nbsp; Zenodo</sub></p>
+      <p><a href="https://doi.org/10.5281/zenodo.22811275"><img src="https://img.shields.io/badge/DOI-10.5281%2Fzenodo.22811275-27272A?style=flat-square" alt="DOI"></a></p>
+    </td>
+  </tr>
+</table>
+
+<details>
+<summary><b>Cite these works</b></summary>
+
+<br>
+
+```text
+Patria, H., & Setiadi, F. (2026). The Forward Deployed Engineer's Handbook: From First Customer Signal to Production Impact Discovering, Building, Deploying and Scaling Enterprise Software and AI. Convergeni by Patria & Co. https://doi.org/10.5281/zenodo.25210594
+
+Patria, H., & Setiadi, F. (2026). Handbook Fundamental hingga Terapan Data Science & AI. Zenodo. https://doi.org/10.5281/zenodo.22811275
+
+Patria, H., & Setiadi, F. (2026). Agentic AI engineering handbook: A handbook for building AI software and databases. Convergeni by Patria & Co. https://doi.org/10.5281/zenodo.22139547
+
+Patria, H., Muhammad Riandhy Anindika, Y., & Muhammad, Z. (2026). Data analytics and AI in ESG, climate change and sustainability: A practitioner's handbook. Convergeni by Patria & Co. and PT Artificial Intelligence Indonesia. https://doi.org/10.5281/zenodo.23399742
+```
+
+</details>
+
+---
+
 <br>
 
 <!-- Layer 1 • Core Intelligence -->
