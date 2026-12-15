@@ -7,11 +7,9 @@ Data & AI · Engineering · Strategy · Research
 [Convergeni](https://convergeni.com/) &nbsp;/&nbsp; [Patria & Co](https://patriaco.co.uk/) &nbsp;/&nbsp; [Curriculum Vitae](./CV/harry-patria-cv.pdf)
 
 <br>
-
 <img src="https://img.shields.io/badge/01%20Intent-18181B?style=flat-square" height="24"/> <img src="https://img.shields.io/badge/02%20Retrieve-27272A?style=flat-square" height="24"/> <img src="https://img.shields.io/badge/03%20Augment-3F3F46?style=flat-square" height="24"/> <img src="https://img.shields.io/badge/04%20Reason-52525B?style=flat-square" height="24"/> <img src="https://img.shields.io/badge/05%20Act-71717A?style=flat-square" height="24"/> <img src="https://img.shields.io/badge/06%20Evaluate-A1A1AA?style=flat-square&labelColor=A1A1AA" height="24"/>
 
 </div>
-
 <br>
 
 ## Products
@@ -71,11 +69,4 @@ Patria, H., Muhammad Riandhy Anindika, Y., & Muhammad, Z. (2026). Data analytics
 <img src="https://img.shields.io/badge/Tableau-27272A?style=flat-square&logo=tableau&logoColor=E97627"/>
 
 <br>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/platane/platane/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/platane/platane/output/github-contribution-grid-snake.svg">
-  <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/platane/platane/output/github-contribution-grid-snake.svg" width="100%">
-</picture>
-
 </div>
