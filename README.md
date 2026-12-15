@@ -1,38 +1,29 @@
+<div align="center">
+
 # Harry Patria
 
-**Data & AI &nbsp;·&nbsp; Engineering &nbsp;·&nbsp; Strategy &nbsp;·&nbsp; Research**
+Data & AI · Engineering · Strategy · Research
 
-I build production software and AI systems, and write the handbooks I wish existed when I started.
+[Convergeni](https://convergeni.com/) &nbsp;/&nbsp; [Patria & Co](https://patriaco.co.uk/) &nbsp;/&nbsp; [Curriculum Vitae](./CV/harry-patria-cv.pdf)
 
 <br>
 
-[![Convergeni](https://img.shields.io/badge/Convergeni-09090B?style=for-the-badge&logoColor=white)](https://convergeni.com/)
-[![Patria & Co](https://img.shields.io/badge/Patria%20%26%20Co-27272A?style=for-the-badge&logoColor=white)](https://patriaco.co.uk/)
-[![Curriculum Vitae](https://img.shields.io/badge/Curriculum%20Vitae-FAFAFA?style=for-the-badge&logoColor=09090B&labelColor=FAFAFA&color=FAFAFA)](./CV/harry-patria-cv.pdf)
+<img src="https://img.shields.io/badge/01%20Intent-18181B?style=flat-square" height="24"/> <img src="https://img.shields.io/badge/02%20Retrieve-27272A?style=flat-square" height="24"/> <img src="https://img.shields.io/badge/03%20Augment-3F3F46?style=flat-square" height="24"/> <img src="https://img.shields.io/badge/04%20Reason-52525B?style=flat-square" height="24"/> <img src="https://img.shields.io/badge/05%20Act-71717A?style=flat-square" height="24"/> <img src="https://img.shields.io/badge/06%20Evaluate-A1A1AA?style=flat-square&labelColor=A1A1AA" height="24"/>
 
 </div>
 
 <br>
 
-## Products
-
-| | Stack | |
-| :-- | :-- | --: |
-| **Convergeni**<br><sub>Web app</sub> | React, PostgreSQL | [convergeni.com](https://convergeni.com/) |
-| **ScenaLite**<br><sub>Desktop app</sub> | Rust, Tauri | [Open](https://patriaco.co.uk/software/scenalite) |
-| **TransformLite**<br><sub>Desktop app</sub> | Rust, Tauri | [Open](https://patriaco.co.uk/software/transformlite) |
-| **Graph RAG**<br><sub>AI platform</sub> | Azure DB, Services, Foundry, Static Web Apps | [Open](https://graphrag.patriaco.co.uk/) |
-
 ## Handbooks
 
-Open access, published on Zenodo. Patria, H. & Setiadi, F. (2026) unless noted.
+Open access, published on Zenodo. Patria, H. & Setiadi, F. (2026) unless noted. Download at [convergeni.com](https://convergeni.com/).
 
 | Title | |
 | :-- | --: |
-| **The Forward Deployed Engineer's Handbook**<br><sub>From first customer signal to production impact</sub> | [![DOI](https://img.shields.io/badge/DOI-25210594-27272A?style=flat-square)](https://doi.org/10.5281/zenodo.25210594) |
-| **Agentic AI Engineering Handbook**<br><sub>Building AI software and databases</sub> | [![DOI](https://img.shields.io/badge/DOI-22139547-27272A?style=flat-square)](https://doi.org/10.5281/zenodo.22139547) |
-| **Data Analytics and AI in ESG, Climate Change and Sustainability**<br><sub>With Anindika, Y. M. R. & Muhammad, Z.</sub> | [![DOI](https://img.shields.io/badge/DOI-23399742-27272A?style=flat-square)](https://doi.org/10.5281/zenodo.23399742) |
-| **Handbook Fundamental hingga Terapan Data Science & AI**<br><sub>Bahasa Indonesia</sub> | [![DOI](https://img.shields.io/badge/DOI-22811275-27272A?style=flat-square)](https://doi.org/10.5281/zenodo.22811275) |
+| **[The Forward Deployed Engineer's Handbook](https://convergeni.com/)**<br><sub>From first customer signal to production impact</sub> | [![DOI](https://img.shields.io/badge/DOI-25210594-27272A?style=flat-square)](https://doi.org/10.5281/zenodo.25210594) |
+| **[Agentic AI Engineering Handbook](https://convergeni.com/)**<br><sub>Building AI software and databases</sub> | [![DOI](https://img.shields.io/badge/DOI-22139547-27272A?style=flat-square)](https://doi.org/10.5281/zenodo.22139547) |
+| **[Data Analytics and AI in ESG, Climate Change and Sustainability](https://convergeni.com/)**<br><sub>With Anindika, Y. M. R. & Muhammad, Z.</sub> | [![DOI](https://img.shields.io/badge/DOI-23399742-27272A?style=flat-square)](https://doi.org/10.5281/zenodo.23399742) |
+| **[Handbook Fundamental hingga Terapan Data Science & AI](https://convergeni.com/)**<br><sub>Bahasa Indonesia</sub> | [![DOI](https://img.shields.io/badge/DOI-22811275-27272A?style=flat-square)](https://doi.org/10.5281/zenodo.22811275) |
 
 <details>
 <summary>Cite</summary>
@@ -48,6 +39,15 @@ Patria, H., Muhammad Riandhy Anindika, Y., & Muhammad, Z. (2026). Data analytics
 ```
 
 </details>
+
+## Products
+
+| Product | Stack | |
+| :-- | :-- | --: |
+| **Convergeni**<br><sub>EdTech platform</sub> | React, PostgreSQL | [Open](https://convergeni.com/) |
+| **ScenaLite**<br><sub>Scenario planning and decision workbench</sub> | Rust, Tauri | [Open](https://patriaco.co.uk/software/scenalite) |
+| **TransformLite**<br><sub>Visual analytical computing workbench</sub> | Rust, Tauri | [Open](https://patriaco.co.uk/software/transformlite) |
+| **GraphRAG**<br><sub>Graph retrieval system for the oil and gas supply chain</sub> | Azure DB, Services, Foundry, Static Web Apps | [Open](https://graphrag.patriaco.co.uk/) |
 
 ## Stack
 
@@ -71,3 +71,11 @@ Patria, H., Muhammad Riandhy Anindika, Y., & Muhammad, Z. (2026). Data analytics
 <img src="https://img.shields.io/badge/Tableau-27272A?style=flat-square&logo=tableau&logoColor=E97627"/>
 
 <br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/platane/platane/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/platane/platane/output/github-contribution-grid-snake.svg">
+  <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/platane/platane/output/github-contribution-grid-snake.svg" width="100%">
+</picture>
+
+</div>
