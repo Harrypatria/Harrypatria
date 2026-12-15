@@ -12,8 +12,6 @@ Data & AI · Engineering · Strategy · Research
 </div>
 <br>
 
-## Products
-
 | Product | Stack |
 | :-- | :-- |
 | **[Convergeni](https://convergeni.com/)**<br><sub>EdTech platform</sub> | React, PostgreSQL |
@@ -21,9 +19,7 @@ Data & AI · Engineering · Strategy · Research
 | **[TransformLite](https://patriaco.co.uk/software/transformlite)**<br><sub>Visual analytical computing workbench</sub> | Rust, Tauri |
 | **[GraphRAG](https://graphrag.patriaco.co.uk/)**<br><sub>Graph retrieval system for the oil and gas supply chain</sub> | Azure DB, Services, Foundry, Static Web Apps |
 
-## Handbooks
-
-Open access, published on Zenodo. Patria, H. & Setiadi, F. (2026) unless noted. Download at [convergeni.com](https://convergeni.com/).
+Open access, published on Convergeni. Patria, H. & Setiadi, F. (2026). Download at [convergeni.com](https://convergeni.com/).
 
 | Title | |
 | :-- | --: |
