@@ -195,10 +195,3 @@ Patria, H., Muhammad Riandhy Anindika, Y., & Muhammad, Z. (2026). Data analytics
 <img src="https://img.shields.io/badge/AI%20Guardrails-FDE725?style=flat-square&logoColor=black" height="24"/>
 
 <br>
-<br>
-
----
-
-<sub>Data & AI &nbsp;·&nbsp; Engineering &nbsp;·&nbsp; Strategy &nbsp;·&nbsp; Research</sub>
-
-</div>
