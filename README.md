@@ -1,14 +1,22 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/platane/platane/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/platane/platane/output/github-contribution-grid-snake.svg">
+  <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/platane/platane/output/github-contribution-grid-snake.svg" width="100%">
+</picture>
+
 <div align="center">
 
 # Harry Patria
 
-Data & AI · Engineering · Strategy · Research
+**Data & AI &nbsp;·&nbsp; Engineering &nbsp;·&nbsp; Strategy &nbsp;·&nbsp; Research**
 
-[Convergeni](https://convergeni.com/) &nbsp;/&nbsp; [Patria & Co](https://patriaco.co.uk/) &nbsp;/&nbsp; [Curriculum Vitae](./CV/harry-patria-cv.pdf)
+I build production software and AI systems, and write the handbooks I wish existed when I started.
 
 <br>
 
-<img src="https://img.shields.io/badge/01%20Intent-18181B?style=flat-square" height="24"/> <img src="https://img.shields.io/badge/02%20Retrieve-27272A?style=flat-square" height="24"/> <img src="https://img.shields.io/badge/03%20Augment-3F3F46?style=flat-square" height="24"/> <img src="https://img.shields.io/badge/04%20Reason-52525B?style=flat-square" height="24"/> <img src="https://img.shields.io/badge/05%20Act-71717A?style=flat-square" height="24"/> <img src="https://img.shields.io/badge/06%20Evaluate-A1A1AA?style=flat-square&labelColor=A1A1AA" height="24"/>
+[![Convergeni](https://img.shields.io/badge/Convergeni-09090B?style=for-the-badge&logoColor=white)](https://convergeni.com/)
+[![Patria & Co](https://img.shields.io/badge/Patria%20%26%20Co-27272A?style=for-the-badge&logoColor=white)](https://patriaco.co.uk/)
+[![Curriculum Vitae](https://img.shields.io/badge/Curriculum%20Vitae-FAFAFA?style=for-the-badge&logoColor=09090B&labelColor=FAFAFA&color=FAFAFA)](./CV/harry-patria-cv.pdf)
 
 </div>
 
