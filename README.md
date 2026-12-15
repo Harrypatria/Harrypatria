@@ -14,6 +14,16 @@ Data & AI · Engineering · Strategy · Research
 
 <br>
 
+## Products
+
+| Product | Stack | |
+| :-- | :-- | --: |
+| **Convergeni**<br><sub>EdTech platform</sub> | React, PostgreSQL | [Open](https://convergeni.com/) |
+| **ScenaLite**<br><sub>Scenario planning and decision workbench</sub> | Rust, Tauri | [Open](https://patriaco.co.uk/software/scenalite) |
+| **TransformLite**<br><sub>Visual analytical computing workbench</sub> | Rust, Tauri | [Open](https://patriaco.co.uk/software/transformlite) |
+| **GraphRAG**<br><sub>Graph retrieval system for the oil and gas supply chain</sub> | Azure DB, Services, Foundry, Static Web Apps | [Open](https://graphrag.patriaco.co.uk/) |
+
+
 ## Handbooks
 
 Open access, published on Zenodo. Patria, H. & Setiadi, F. (2026) unless noted. Download at [convergeni.com](https://convergeni.com/).
@@ -39,15 +49,6 @@ Patria, H., Muhammad Riandhy Anindika, Y., & Muhammad, Z. (2026). Data analytics
 ```
 
 </details>
-
-## Products
-
-| Product | Stack | |
-| :-- | :-- | --: |
-| **Convergeni**<br><sub>EdTech platform</sub> | React, PostgreSQL | [Open](https://convergeni.com/) |
-| **ScenaLite**<br><sub>Scenario planning and decision workbench</sub> | Rust, Tauri | [Open](https://patriaco.co.uk/software/scenalite) |
-| **TransformLite**<br><sub>Visual analytical computing workbench</sub> | Rust, Tauri | [Open](https://patriaco.co.uk/software/transformlite) |
-| **GraphRAG**<br><sub>Graph retrieval system for the oil and gas supply chain</sub> | Azure DB, Services, Foundry, Static Web Apps | [Open](https://graphrag.patriaco.co.uk/) |
 
 ## Stack
 
