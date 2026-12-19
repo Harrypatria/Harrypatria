@@ -1,9 +1,5 @@
 <div align="center">
 
-# Harry Patria
-
-Data & AI · Engineering · Strategy · Research
-
 [Convergeni](https://convergeni.com/) &nbsp;/&nbsp; [Patria & Co](https://patriaco.co.uk/) &nbsp;/&nbsp; [Curriculum Vitae](./CV/harry-patria-cv.pdf)
 
 <br>
