@@ -1,7 +1,4 @@
 <div align="center">
-
-[Convergeni](https://convergeni.com/) &nbsp;/&nbsp; [Patria & Co](https://patriaco.co.uk/) &nbsp;/&nbsp; [Curriculum Vitae](./CV/harry-patria-cv.pdf)
-
 <br>
 <img src="https://img.shields.io/badge/01%20Intent-18181B?style=flat-square" height="24"/> <img src="https://img.shields.io/badge/02%20Retrieve-27272A?style=flat-square" height="24"/> <img src="https://img.shields.io/badge/03%20Augment-3F3F46?style=flat-square" height="24"/> <img src="https://img.shields.io/badge/04%20Reason-52525B?style=flat-square" height="24"/> <img src="https://img.shields.io/badge/05%20Act-71717A?style=flat-square" height="24"/> <img src="https://img.shields.io/badge/06%20Evaluate-A1A1AA?style=flat-square&labelColor=A1A1AA" height="24"/>
 
