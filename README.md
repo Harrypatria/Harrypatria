@@ -10,7 +10,6 @@
 | **[Convergeni](https://convergeni.com/)**<br><sub>EdTech platform</sub> | ![React](https://img.shields.io/badge/React-27272A?style=flat-square&logo=react&logoColor=61DAFB) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-27272A?style=flat-square&logo=postgresql&logoColor=4169E1) |
 | **[ScenaLite](https://patriaco.co.uk/software/scenalite)**<br><sub>Scenario planning and decision workbench</sub> | ![Rust](https://img.shields.io/badge/Rust-27272A?style=flat-square&logo=rust&logoColor=FFFFFF) ![Tauri](https://img.shields.io/badge/Tauri-27272A?style=flat-square&logo=tauri&logoColor=FFC131) |
 | **[TransformLite](https://patriaco.co.uk/software/transformlite)**<br><sub>Visual analytical computing workbench</sub> | ![Rust](https://img.shields.io/badge/Rust-27272A?style=flat-square&logo=rust&logoColor=FFFFFF) ![Tauri](https://img.shields.io/badge/Tauri-27272A?style=flat-square&logo=tauri&logoColor=FFC131) |
-| **[GraphRAG](https://graphrag.patriaco.co.uk/)**<br><sub>Graph retrieval system for the oil and gas supply chain</sub> | ![Azure DB](https://img.shields.io/badge/Azure%20DB-27272A?style=flat-square&logo=microsoftazure&logoColor=0078D4) ![Azure Foundry](https://img.shields.io/badge/Azure%20Foundry-27272A?style=flat-square&logo=microsoftazure&logoColor=0078D4) ![Static Web Apps](https://img.shields.io/badge/Static%20Web%20Apps-27272A?style=flat-square&logo=microsoftazure&logoColor=0078D4) |
 
 Open access, published on Convergeni. Patria, H. & Setiadi, F. (2026). Download at [convergeni.com](https://convergeni.com/).
 
