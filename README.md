@@ -10,7 +10,7 @@
 | **[Convergeni](https://convergeni.com/)**<br><sub>EdTech platform</sub> | ![React](https://img.shields.io/badge/React-27272A?style=flat-square&logo=react&logoColor=61DAFB) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-27272A?style=flat-square&logo=postgresql&logoColor=4169E1) |
 | **[ScenaLite](https://patriaco.co.uk/software/scenalite)**<br><sub>Scenario planning and decision workbench</sub> | ![Rust](https://img.shields.io/badge/Rust-27272A?style=flat-square&logo=rust&logoColor=FFFFFF) ![Tauri](https://img.shields.io/badge/Tauri-27272A?style=flat-square&logo=tauri&logoColor=FFC131) |
 | **[TransformLite](https://patriaco.co.uk/software/transformlite)**<br><sub>Visual analytical computing workbench</sub> | ![Rust](https://img.shields.io/badge/Rust-27272A?style=flat-square&logo=rust&logoColor=FFFFFF) ![Tauri](https://img.shields.io/badge/Tauri-27272A?style=flat-square&logo=tauri&logoColor=FFC131) |
-| **[Oil Supply Chain GraphRAG](https://patriaco.co.uk)**<br><sub>Knowledge graph explorer for the oil supply chain</sub> | ![React](https://shields.io) ![Python](https://shields.io) ![FastAPI](https://shields.io) |
+| **[Oil Supply Chain GraphRAG](https://patriaco.co.uk)**<br><sub>Knowledge graph explorer for the oil supply chain</sub> | <img src="https://shields.io"/> <img src="https://img.shields.io/badge/Python-27272A?style=flat-square&logo=python&logoColor=white"/> <img src="https://shields.io"/> |
 
 Open access, published on Convergeni. Patria, H. & Setiadi, F. (2026). Download at [convergeni.com](https://convergeni.com/).
 
