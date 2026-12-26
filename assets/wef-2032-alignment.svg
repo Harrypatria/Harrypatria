@@ -1,0 +1,189 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 426" width="1200" height="426" fill="none" role="img" aria-labelledby="wef-t wef-d">
+  <title id="wef-t">Career Horizon &amp; WEF Fastest-Growing Skills (2027–2032)</title>
+  <desc id="wef-d">Transparent Gestalt monochrome infographic mapping Dr. Harry Patria's 2008–2032 career timeline to the top 5 WEF fastest-growing skills for 2027–2032 with exact employer net-growth percentages and zero overlapping text.</desc>
+  <defs>
+    <style>
+      :root {
+        --ink: #F4F4F5;
+        --ink-2: #D4D4D8;
+        --muted: #A1A1AA;
+        --rule: rgba(161, 161, 170, 0.22);
+        --track: rgba(161, 161, 170, 0.14);
+        --node-bg: #0D1117;
+        --g1: #D4D4D8;
+        --g2: #A1A1AA;
+        --g3: #71717A;
+        --g4: #52525B;
+        --accent: #38BDF8;
+      }
+      @media (prefers-color-scheme: light) {
+        :root {
+          --ink: #09090B;
+          --ink-2: #27272A;
+          --muted: #52525B;
+          --rule: rgba(24, 24, 27, 0.14);
+          --track: rgba(24, 24, 27, 0.08);
+          --node-bg: #FFFFFF;
+          --g1: #27272A;
+          --g2: #52525B;
+          --g3: #71717A;
+          --g4: #A1A1AA;
+          --accent: #0284C7;
+        }
+      }
+      .f-sans { font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif; }
+      .f-mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace; }
+      .c-ink { fill: var(--ink); }
+      .c-ink2 { fill: var(--ink-2); }
+      .c-muted { fill: var(--muted); }
+      .c-accent { fill: var(--accent); }
+      .s-rule { stroke: var(--rule); }
+
+      /* Gentle opacity pulse on the primary highlight bar so all bars stay rendered immediately in static views */
+      .bar-accent-pulse {
+        animation: barGlow 4.5s ease-in-out infinite;
+      }
+      @keyframes barGlow {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.78; }
+      }
+      .spine-dash { stroke-dasharray: 4 5; }
+      .grid-tick { stroke: var(--rule); stroke-dasharray: 2 4; stroke-width: 1; }
+
+      @media (prefers-reduced-motion: reduce) {
+        .bar-accent-pulse { animation: none !important; opacity: 1 !important; }
+      }
+    </style>
+  </defs>
+
+  <!-- Header -->
+  <g transform="translate(24, 30)">
+    <text x="0" y="0" class="f-sans c-ink" font-size="24" font-weight="800" letter-spacing="-0.03em">CAREER HORIZON · WEF 2027–2032</text>
+    <text x="1152" y="0" text-anchor="end" class="f-mono c-muted" font-size="10.5">TIMELINE 2008–2032 · WEF OUTLOOK</text>
+    <line x1="0" y1="16" x2="1152" y2="16" class="s-rule" stroke-width="1"/>
+  </g>
+
+  <!-- Column Headers (y=78) -->
+  <text x="24" y="78" class="f-mono c-muted" font-size="10" font-weight="600" letter-spacing="0.06em">HORIZON TIMELINE</text>
+  <text x="454" y="78" class="f-mono c-muted" font-size="10" font-weight="600" letter-spacing="0.06em">TOP SKILLS BY 2032 &amp; CV EVIDENCE</text>
+  <text x="1176" y="78" text-anchor="end" class="f-mono c-muted" font-size="10" letter-spacing="0.04em">NET GROWTH</text>
+
+  <!-- LEFT COLUMN: Clean Vertical Timeline (5 milestones, y=112..336, last subtitle ends y=370) -->
+  <g transform="translate(24, 0)">
+    <!-- Solid spine 2008 -> 2026 -->
+    <line x1="12" y1="112" x2="12" y2="280" class="s-rule" stroke-width="1.5"/>
+    <!-- Dashed forward horizon 2026 -> 2032 -->
+    <line x1="12" y1="280" x2="12" y2="336" stroke="var(--g3)" stroke-width="1.5" class="spine-dash"/>
+
+    <!-- M1 -->
+    <g transform="translate(0, 112)">
+      <circle cx="12" cy="0" r="4.5" fill="var(--node-bg)" stroke="var(--g3)" stroke-width="1.8"/>
+      <text x="30" y="3" class="f-mono c-muted" font-size="9.8">2008–2019</text>
+      <text x="30" y="20" class="f-sans c-ink2" font-size="12.5" font-weight="600">Energy &amp; Process Systems</text>
+      <text x="30" y="34" class="f-mono c-muted" font-size="9.1">Pertamina Group · SKK Migas · Tetra Pak Engineering</text>
+    </g>
+
+    <!-- M2 -->
+    <g transform="translate(0, 168)">
+      <circle cx="12" cy="0" r="4.5" fill="var(--node-bg)" stroke="var(--g2)" stroke-width="1.8"/>
+      <text x="30" y="3" class="f-mono c-muted" font-size="9.8">2020–2021</text>
+      <text x="30" y="20" class="f-sans c-ink2" font-size="12.5" font-weight="600">Executive &amp; Academic Lead</text>
+      <text x="30" y="34" class="f-mono c-muted" font-size="9.3">RPE-Engineering · 200+ corporate clients</text>
+    </g>
+
+    <!-- M3 -->
+    <g transform="translate(0, 224)">
+      <circle cx="12" cy="0" r="4.5" fill="var(--node-bg)" stroke="var(--g1)" stroke-width="1.8"/>
+      <text x="30" y="3" class="f-mono c-muted" font-size="9.8">2021–2025</text>
+      <text x="30" y="20" class="f-sans c-ink2" font-size="12.5" font-weight="600">Patria &amp; Co. / Convergeni</text>
+      <text x="30" y="34" class="f-mono c-muted" font-size="9.3">Founder, CEO &amp; Chief Data and AI</text>
+    </g>
+
+    <!-- M4 (KEY HIGHLIGHT: 2026) -->
+    <g transform="translate(0, 280)">
+      <circle cx="12" cy="0" r="6" fill="var(--accent)" stroke="var(--node-bg)" stroke-width="2"/>
+      <text x="30" y="3" class="f-mono c-accent" font-size="9.8" font-weight="700">2026 · NOW</text>
+      <text x="30" y="20" class="f-sans c-ink" font-size="12.5" font-weight="700">i-Vigilant UK &amp; PhD Viva</text>
+      <text x="30" y="34" class="f-mono c-muted" font-size="9.3">Principal AI Eng. · Strathclyde PhD</text>
+    </g>
+
+    <!-- M5 (2027–2032 Horizon) -->
+    <g transform="translate(0, 336)">
+      <circle cx="12" cy="0" r="4.5" fill="var(--node-bg)" stroke="var(--g2)" stroke-width="1.8" stroke-dasharray="2 2"/>
+      <text x="30" y="3" class="f-mono c-muted" font-size="9.8">2027–2032</text>
+      <text x="30" y="20" class="f-sans c-ink2" font-size="12.5" font-weight="600">Horizon Readiness</text>
+      <text x="30" y="34" class="f-mono c-muted" font-size="9.3">Agentic AI · ESG · PMI-CPMAI® (2029)</text>
+    </g>
+  </g>
+
+  <!-- Vertical separator (ends cleanly at y=384, above bottom rule y=396) -->
+  <line x1="414" y1="68" x2="414" y2="384" class="s-rule" stroke-width="1"/>
+
+  <!-- RIGHT COLUMN: Top 5 WEF Fastest-Growing Skills (2027–2032) -->
+  <!-- Local coordinate system: x=0..722 maps to SVG x=454..1176 -->
+  <!-- Track spans x=298..628 (width=330px = 60% scale -> 5.5px per 1%) -->
+  <g transform="translate(454, 0)">
+    <!-- Scale tick labels cleanly at top of numeric chart (y=96) -->
+    <g class="f-mono c-muted" font-size="8.8">
+      <text x="298" y="96" text-anchor="middle">0%</text>
+      <text x="408" y="96" text-anchor="middle">20%</text>
+      <text x="518" y="96" text-anchor="middle">40%</text>
+      <text x="628" y="96" text-anchor="middle">60%</text>
+    </g>
+
+    <!-- Subtle scale reference lines strictly behind quantitative rows 1–4 (stops cleanly above qualitative row 5) -->
+    <line x1="298" y1="103" x2="298" y2="314" class="s-rule" stroke-width="1"/>
+    <line x1="408" y1="103" x2="408" y2="314" class="grid-tick"/>
+    <line x1="518" y1="103" x2="518" y2="314" class="grid-tick"/>
+    <line x1="628" y1="103" x2="628" y2="314" class="grid-tick"/>
+
+    <!-- 1. AI literacy — 53% (291.5px) — KEY HIGHLIGHT -->
+    <g transform="translate(0, 120)">
+      <text x="0" y="0" class="f-sans c-accent" font-size="12.5" font-weight="700">01 · AI literacy</text>
+      <text x="0" y="16" class="f-mono c-muted" font-size="9.3">4 handbooks · 3,000+ users trained</text>
+      <rect x="298" y="-3" width="330" height="12" rx="6" fill="var(--track)"/>
+      <rect x="298" y="-3" width="291.5" height="12" rx="6" fill="var(--accent)" class="bar-accent-pulse"/>
+      <text x="722" y="7" text-anchor="end" class="f-mono c-accent" font-size="13" font-weight="700">53%</text>
+    </g>
+
+    <!-- 2. AI, automation & data application — 52% (286px) -->
+    <g transform="translate(0, 176)">
+      <text x="0" y="0" class="f-sans c-ink" font-size="12.5" font-weight="600">02 · AI, automation &amp; data</text>
+      <text x="0" y="16" class="f-mono c-muted" font-size="9.3">GraphRAG · PyTorch · pgvector</text>
+      <rect x="298" y="-3" width="330" height="12" rx="6" fill="var(--track)"/>
+      <rect x="298" y="-3" width="286" height="12" rx="6" fill="var(--g1)"/>
+      <text x="722" y="7" text-anchor="end" class="f-mono c-ink" font-size="13" font-weight="600">52%</text>
+    </g>
+
+    <!-- 3. Agility, flexibility & resilience — 46% (253px) -->
+    <g transform="translate(0, 232)">
+      <text x="0" y="0" class="f-sans c-ink2" font-size="12.5" font-weight="600">03 · Agility, flexibility &amp; resilience</text>
+      <text x="0" y="16" class="f-mono c-muted" font-size="9.3">2 PhDs · 2 MScs · 3 countries</text>
+      <rect x="298" y="-3" width="330" height="12" rx="6" fill="var(--track)"/>
+      <rect x="298" y="-3" width="253" height="12" rx="6" fill="var(--g2)"/>
+      <text x="722" y="7" text-anchor="end" class="f-mono c-ink2" font-size="13" font-weight="600">46%</text>
+    </g>
+
+    <!-- 4. Analytical & systems thinking — 45% (247.5px) -->
+    <g transform="translate(0, 288)">
+      <text x="0" y="0" class="f-sans c-ink2" font-size="12.5" font-weight="600">04 · Analytical &amp; systems thinking</text>
+      <text x="0" y="16" class="f-mono c-muted" font-size="9.3">Bayesian · Monte Carlo · SKK Migas</text>
+      <rect x="298" y="-3" width="330" height="12" rx="6" fill="var(--track)"/>
+      <rect x="298" y="-3" width="247.5" height="12" rx="6" fill="var(--g3)"/>
+      <text x="722" y="7" text-anchor="end" class="f-mono c-ink2" font-size="13" font-weight="600">45%</text>
+    </g>
+
+    <!-- 5. Creative thinking & collaboration — Essential human complement (no numeric % invented) -->
+    <g transform="translate(0, 344)">
+      <text x="0" y="0" class="f-sans c-ink2" font-size="12.5" font-weight="600">05 · Creative thinking &amp; collab.</text>
+      <text x="0" y="16" class="f-mono c-muted" font-size="9.3">300+ use cases · scenario planning</text>
+      <rect x="298" y="-3" width="330" height="12" rx="6" fill="none" stroke="var(--g4)" stroke-width="1.2" stroke-dasharray="4 4"/>
+      <text x="298" y="23" class="f-mono c-muted" font-size="9">Essential human complement to automation</text>
+      <text x="722" y="7" text-anchor="end" class="f-mono c-muted" font-size="11.5" font-weight="600">Core</text>
+    </g>
+  </g>
+
+  <!-- Bottom rule & unobstructed source caption (M5 subtitle y=370 | row 5 caption y=367 | rule y=396 | source y=415) -->
+  <line x1="24" y1="396" x2="1176" y2="396" class="s-rule" stroke-width="0.9"/>
+  <text x="24" y="415" class="f-mono c-muted" font-size="9.3">Source: World Economic Forum (WEF) fastest-growing skills outlook, 2027–2032 · Share of employers expecting net importance growth</text>
+</svg>

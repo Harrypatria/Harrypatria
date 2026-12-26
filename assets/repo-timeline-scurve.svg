@@ -1,0 +1,387 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 736" width="1200" height="736" fill="none" role="img" aria-labelledby="sc-t sc-d">
+  <title id="sc-t">GitHub Repository Tracks — S-Curve Flow</title>
+  <desc id="sc-d">Tableau/DuelingData Game-of-Thrones-inspired S-curve parallel track visualization mapping 12 flagship GitHub repositories across 5 domain sigils with real hyperlinks and exact concentric arc geometry.</desc>
+  <defs>
+    <style>
+      :root {
+        --ink: #F4F4F5; --ink-2: #D4D4D8; --muted: #A1A1AA;
+        --rule: rgba(161,161,170,0.22); --node-bg: #0D1117; --sigil-bg: rgba(161,161,170,0.06);
+        --g1: #D4D4D8; --g2: #A1A1AA; --g3: #71717A; --g4: #52525B;
+        --accent: #38BDF8;
+      }
+      @media (prefers-color-scheme: light) {
+        :root {
+          --ink: #09090B; --ink-2: #27272A; --muted: #52525B;
+          --rule: rgba(24,24,27,0.14); --node-bg: #FFFFFF; --sigil-bg: rgba(24,24,27,0.04);
+          --g1: #27272A; --g2: #52525B; --g3: #71717A; --g4: #A1A1AA;
+          --accent: #0284C7;
+        }
+      }
+      .f-sans { font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif; }
+      .f-mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace; }
+      .c-ink { fill: var(--ink); } .c-ink2 { fill: var(--ink-2); }
+      .c-muted { fill: var(--muted); } .c-accent { fill: var(--accent); }
+      .s-rule { stroke: var(--rule); }
+      .track-link { cursor: pointer; text-decoration: none; }
+      .track-link:hover path { stroke-opacity: 1 !important; }
+      .track-flagship { animation: flagPulse 4.2s ease-in-out infinite; }
+      .hero-dot { animation: dotPulse 3.2s ease-in-out infinite; }
+      @keyframes flagPulse { 0%, 100% { stroke-opacity: 0.98; } 50% { stroke-opacity: 0.65; } }
+      @keyframes dotPulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+      @media (prefers-reduced-motion: reduce) {
+        .track-flagship, .hero-dot { animation: none !important; opacity: 1 !important; stroke-opacity: 0.98 !important; }
+      }
+    </style>
+  </defs>
+
+  <!-- Upper-Left Bar Chart Title & Grid (Stars per flagship repo, sqrt scale) -->
+  <text x="112" y="28" class="f-sans c-ink" font-size="14" font-weight="700">Stars by Repository</text>
+  <text x="112" y="42" class="f-mono c-muted" font-size="8.6">sqrt scale · 12 flagship tracks</text>
+  <g>
+    <line x1="94" y1="143.1" x2="254" y2="143.1" class="s-rule" stroke-width="0.7"/>
+    <text x="88" y="146.1" text-anchor="end" class="f-mono c-muted" font-size="7.8">16★</text>
+    <line x1="94" y1="96.9" x2="254" y2="96.9" class="s-rule" stroke-width="0.7"/>
+    <text x="88" y="99.9" text-anchor="end" class="f-mono c-muted" font-size="7.8">67★</text>
+    <line x1="94" y1="52.0" x2="254" y2="52.0" class="s-rule" stroke-width="0.7"/>
+    <text x="88" y="55.0" text-anchor="end" class="f-mono c-muted" font-size="7.8">149★</text>
+    <line x1="94" y1="188" x2="254" y2="188" class="s-rule" stroke-width="1"/>
+    <a href="https://github.com/Harrypatria/senior-fde" target="_blank" rel="noopener noreferrer" class="track-link">
+      <title>senior-fde — ★149 · ⑂65</title>
+      <rect x="108.40" y="52.0" width="7.2" height="136.0" rx="1.5" fill="var(--accent)" opacity="0.96"/>
+    </a>
+    <a href="https://github.com/Harrypatria/Agentic-AI-Masterclass-Handbook-Usecases-Convergeni" target="_blank" rel="noopener noreferrer" class="track-link">
+      <title>Agentic-AI-Masterclass-Handbook-Usecases-Convergeni — ★43 · ⑂22</title>
+      <rect x="119.90" y="114.9" width="7.2" height="73.1" rx="1.5" fill="var(--accent)" opacity="0.96"/>
+    </a>
+    <a href="https://github.com/Harrypatria/proof-cv" target="_blank" rel="noopener noreferrer" class="track-link">
+      <title>proof-cv — ★16 · ⑂5</title>
+      <rect x="131.40" y="143.4" width="7.2" height="44.6" rx="1.5" fill="var(--accent)" opacity="0.78"/>
+    </a>
+    <a href="https://github.com/Harrypatria/Python_MasterClass" target="_blank" rel="noopener noreferrer" class="track-link">
+      <title>Python_MasterClass — ★34 · ⑂9</title>
+      <rect x="142.90" y="123.0" width="7.2" height="65.0" rx="1.5" fill="var(--g1)" opacity="0.78"/>
+    </a>
+    <a href="https://github.com/Harrypatria/SQLite_Advanced_Tutorial_Google_Colab" target="_blank" rel="noopener noreferrer" class="track-link">
+      <title>SQLite_Advanced_Tutorial_Google_Colab — ★28 · ⑂4</title>
+      <rect x="154.40" y="129.0" width="7.2" height="59.0" rx="1.5" fill="var(--g1)" opacity="0.78"/>
+    </a>
+    <a href="https://github.com/Harrypatria/data_science_handbook_lengkap_berbahasa_Indonesia" target="_blank" rel="noopener noreferrer" class="track-link">
+      <title>data_science_handbook_lengkap_berbahasa_Indonesia — ★15 · ⑂25</title>
+      <rect x="165.90" y="144.8" width="7.2" height="43.2" rx="1.5" fill="var(--g1)" opacity="0.78"/>
+    </a>
+    <a href="https://github.com/Harrypatria/Basic-to-Advanced-Tutorial-of-Network-Analytics-with-NetworkX" target="_blank" rel="noopener noreferrer" class="track-link">
+      <title>Basic-to-Advanced-Tutorial-of-Network-Analytics-with-NetworkX — ★12 · ⑂4</title>
+      <rect x="177.40" y="149.4" width="7.2" height="38.6" rx="1.5" fill="var(--g1)" opacity="0.78"/>
+    </a>
+    <a href="https://github.com/Harrypatria/Basic-to-Advanced-Optimization-Tutorial-with-PuLP-Python" target="_blank" rel="noopener noreferrer" class="track-link">
+      <title>Basic-to-Advanced-Optimization-Tutorial-with-PuLP-Python — ★31 · ⑂7</title>
+      <rect x="188.90" y="126.0" width="7.2" height="62.0" rx="1.5" fill="var(--g2)" opacity="0.78"/>
+    </a>
+    <a href="https://github.com/Harrypatria/EV-Optimization-Charging-Station" target="_blank" rel="noopener noreferrer" class="track-link">
+      <title>EV-Optimization-Charging-Station — ★8 · ⑂0</title>
+      <rect x="200.40" y="156.5" width="7.2" height="31.5" rx="1.5" fill="var(--g2)" opacity="0.78"/>
+    </a>
+    <a href="https://github.com/Harrypatria/Awesome-fullstack-prediction-app-" target="_blank" rel="noopener noreferrer" class="track-link">
+      <title>Awesome-fullstack-prediction-app- — ★13 · ⑂55</title>
+      <rect x="211.90" y="147.8" width="7.2" height="40.2" rx="1.5" fill="var(--g3)" opacity="0.78"/>
+    </a>
+    <a href="https://github.com/Harrypatria/ExplainableAI" target="_blank" rel="noopener noreferrer" class="track-link">
+      <title>ExplainableAI — ★9 · ⑂0</title>
+      <rect x="223.40" y="154.6" width="7.2" height="33.4" rx="1.5" fill="var(--g4)" opacity="0.78"/>
+    </a>
+    <a href="https://github.com/Harrypatria/500-AI-Machine-Learning-Optimisation-RAG-in-Energy-Industry" target="_blank" rel="noopener noreferrer" class="track-link">
+      <title>500-AI-Machine-Learning-Optimisation-RAG-in-Energy-Industry — ★6 · ⑂3</title>
+      <rect x="234.90" y="160.7" width="7.2" height="27.3" rx="1.5" fill="var(--g4)" opacity="0.78"/>
+    </a>
+    <rect x="106.25" y="188" width="34.50" height="18" fill="var(--accent)" opacity="0.92"/>
+    <rect x="140.75" y="188" width="46.00" height="18" fill="var(--g1)" opacity="0.85"/>
+    <rect x="186.75" y="188" width="23.00" height="18" fill="var(--g2)" opacity="0.85"/>
+    <rect x="209.75" y="188" width="11.50" height="18" fill="var(--g3)" opacity="0.85"/>
+    <rect x="221.25" y="188" width="23.00" height="18" fill="var(--g4)" opacity="0.85"/>
+  </g>
+  <text x="88" y="201" text-anchor="end" class="f-mono c-muted" font-size="8.5" font-weight="600">Domain</text>
+
+  <!-- Upper-Right Editorial Title & Concise Narrative (mirrors Game of Thrones masthead) -->
+  <g transform="translate(362, 0)">
+    <text x="0" y="54" class="f-sans c-ink" font-size="30" font-weight="800" letter-spacing="-0.03em">REPOSITORY CHRONICLE</text>
+    <a href="https://github.com/Harrypatria?tab=repositories" target="_blank" rel="noopener noreferrer">
+      <text x="812" y="46" text-anchor="end" class="f-mono c-accent" font-size="10">GITHUB.COM/HARRYPATRIA ↗</text>
+    </a>
+    <line x1="0" y1="68" x2="812" y2="68" class="s-rule" stroke-width="1"/>
+
+    <text x="0" y="92" class="f-sans c-ink2" font-size="12.2">Each ribbon traces a flagship repository from <tspan class="c-accent" font-weight="700">senior-fde</tspan> (149★ · 65⑂) across AI Agents,</text>
+    <text x="0" y="110" class="f-sans c-ink2" font-size="12.2">Handbooks, Optimization, Apps &amp; ML. Line thickness reflects community reach; filled dots mark</text>
+    <text x="0" y="128" class="f-sans c-ink2" font-size="12.2">active 2026 releases. Click any bar, ribbon, or index entry to open the live GitHub repository.</text>
+  </g>
+
+  <!-- 5 Geometric Domain Sigil Medallions -->
+  <g>
+    <g transform="translate(384, 176)">
+      <circle cx="0" cy="0" r="22" fill="var(--sigil-bg)" stroke="var(--accent)" stroke-width="1.8"/>
+      <polygon points="0,-10 9,5 0,2 -9,5" fill="none" stroke="var(--accent)" stroke-width="1.6"/>
+      <text x="0" y="34" text-anchor="middle" class="f-sans c-accent" font-size="8.8" font-weight="700">AI Agents</text>
+      <text x="0" y="45" text-anchor="middle" class="f-mono c-muted" font-size="7.8">232★</text>
+    </g>
+    <g transform="translate(486, 176)">
+      <circle cx="0" cy="0" r="22" fill="var(--sigil-bg)" stroke="var(--g1)" stroke-width="1.2"/>
+      <rect x="-7" y="-8" width="14" height="16" rx="2" fill="none" stroke="var(--g1)" stroke-width="1.4"/><line x1="-3" y1="-3" x2="4" y2="-3" stroke="var(--g1)" stroke-width="1.1"/><line x1="-3" y1="2" x2="4" y2="2" stroke="var(--g1)" stroke-width="1.1"/>
+      <text x="0" y="34" text-anchor="middle" class="f-sans c-ink2" font-size="8.8" font-weight="600">Handbooks</text>
+      <text x="0" y="45" text-anchor="middle" class="f-mono c-muted" font-size="7.8">136★</text>
+    </g>
+    <g transform="translate(588, 176)">
+      <circle cx="0" cy="0" r="22" fill="var(--sigil-bg)" stroke="var(--g2)" stroke-width="1.2"/>
+      <polyline points="-7,4 -2,-6 2,1 7,-7" fill="none" stroke="var(--g2)" stroke-width="1.5" stroke-linejoin="round"/>
+      <text x="0" y="34" text-anchor="middle" class="f-sans c-ink2" font-size="8.8" font-weight="600">Energy/Opt</text>
+      <text x="0" y="45" text-anchor="middle" class="f-mono c-muted" font-size="7.8">64★</text>
+    </g>
+    <g transform="translate(690, 176)">
+      <circle cx="0" cy="0" r="22" fill="var(--sigil-bg)" stroke="var(--g3)" stroke-width="1.2"/>
+      <rect x="-8" y="-6" width="16" height="12" rx="2" fill="none" stroke="var(--g3)" stroke-width="1.4"/><line x1="-8" y1="-1" x2="8" y2="-1" stroke="var(--g3)" stroke-width="1.1"/>
+      <text x="0" y="34" text-anchor="middle" class="f-sans c-ink2" font-size="8.8" font-weight="600">Full-Stack</text>
+      <text x="0" y="45" text-anchor="middle" class="f-mono c-muted" font-size="7.8">18★</text>
+    </g>
+    <g transform="translate(792, 176)">
+      <circle cx="0" cy="0" r="22" fill="var(--sigil-bg)" stroke="var(--g4)" stroke-width="1.2"/>
+      <circle cx="0" cy="0" r="6" fill="none" stroke="var(--g4)" stroke-width="1.3"/><circle cx="0" cy="0" r="2" fill="var(--g4)"/>
+      <text x="0" y="34" text-anchor="middle" class="f-sans c-ink2" font-size="8.8" font-weight="600">ML &amp; Sci</text>
+      <text x="0" y="45" text-anchor="middle" class="f-mono c-muted" font-size="7.8">108★</text>
+    </g>
+  </g>
+
+  <!-- Status Legend next to Sigils -->
+  <g transform="translate(924, 166)" class="f-mono c-muted" font-size="8.8">
+    <circle cx="8" cy="0" r="3.8" fill="var(--g2)" stroke="var(--g2)" stroke-width="1.3"/>
+    <text x="18" y="3">Active 2026 release</text>
+    <circle cx="8" cy="18" r="3.8" fill="var(--node-bg)" stroke="var(--g2)" stroke-width="1.3"/>
+    <text x="18" y="21">Evergreen archive</text>
+    <line x1="3" y1="36" x2="14" y2="36" stroke="var(--accent)" stroke-width="4.2" stroke-linecap="round"/>
+    <text x="18" y="39" class="c-ink2">Thickness = impact</text>
+  </g>
+
+  <!-- Exact Concentric S-Curve Parallel Tracks -->
+  <g>
+    <a href="https://github.com/Harrypatria/senior-fde" target="_blank" rel="noopener noreferrer" class="track-link">
+      <title>senior-fde — ★149 · ⑂65 · Open on GitHub</title>
+      <path d="M 112.00 206.00 L 112.00 224.00 A 178.00 178.00 0 0 0 290.00 402.00 L 768.00 402.00 A 72.00 72.00 0 0 1 768.00 546.00 L 352.00 546.00 A 72.00 72.00 0 0 1 280.00 474.00" stroke="var(--accent)" stroke-width="4.6" stroke-opacity="0.98" stroke-linecap="round" fill="none" class=" track-flagship"/>
+    </a>
+    <a href="https://github.com/Harrypatria/Agentic-AI-Masterclass-Handbook-Usecases-Convergeni" target="_blank" rel="noopener noreferrer" class="track-link">
+      <title>Agentic-AI-Masterclass-Handbook-Usecases-Convergeni — ★43 · ⑂22 · Open on GitHub</title>
+      <path d="M 123.50 206.00 L 123.50 224.00 A 166.50 166.50 0 0 0 290.00 390.50 L 768.00 390.50 A 83.50 83.50 0 0 1 768.00 557.50 L 352.00 557.50 A 83.50 83.50 0 0 1 268.50 474.00" stroke="var(--accent)" stroke-width="3.3" stroke-opacity="0.98" stroke-linecap="round" fill="none" class=""/>
+    </a>
+    <a href="https://github.com/Harrypatria/proof-cv" target="_blank" rel="noopener noreferrer" class="track-link">
+      <title>proof-cv — ★16 · ⑂5 · Open on GitHub</title>
+      <path d="M 135.00 206.00 L 135.00 224.00 A 155.00 155.00 0 0 0 290.00 379.00 L 768.00 379.00 A 95.00 95.00 0 0 1 768.00 569.00 L 352.00 569.00 A 95.00 95.00 0 0 1 257.00 474.00" stroke="var(--accent)" stroke-width="2.2" stroke-opacity="0.65" stroke-linecap="round" fill="none" class=""/>
+    </a>
+    <a href="https://github.com/Harrypatria/Python_MasterClass" target="_blank" rel="noopener noreferrer" class="track-link">
+      <title>Python_MasterClass — ★34 · ⑂9 · Open on GitHub</title>
+      <path d="M 146.50 206.00 L 146.50 224.00 A 143.50 143.50 0 0 0 290.00 367.50 L 768.00 367.50 A 106.50 106.50 0 0 1 768.00 580.50 L 352.00 580.50 A 106.50 106.50 0 0 1 245.50 474.00" stroke="var(--g1)" stroke-width="3.3" stroke-opacity="0.78" stroke-linecap="round" fill="none" class=""/>
+    </a>
+    <a href="https://github.com/Harrypatria/SQLite_Advanced_Tutorial_Google_Colab" target="_blank" rel="noopener noreferrer" class="track-link">
+      <title>SQLite_Advanced_Tutorial_Google_Colab — ★28 · ⑂4 · Open on GitHub</title>
+      <path d="M 158.00 206.00 L 158.00 224.00 A 132.00 132.00 0 0 0 290.00 356.00 L 768.00 356.00 A 118.00 118.00 0 0 1 768.00 592.00 L 352.00 592.00 A 118.00 118.00 0 0 1 234.00 474.00" stroke="var(--g1)" stroke-width="3.3" stroke-opacity="0.78" stroke-linecap="round" fill="none" class=""/>
+    </a>
+    <a href="https://github.com/Harrypatria/data_science_handbook_lengkap_berbahasa_Indonesia" target="_blank" rel="noopener noreferrer" class="track-link">
+      <title>data_science_handbook_lengkap_berbahasa_Indonesia — ★15 · ⑂25 · Open on GitHub</title>
+      <path d="M 169.50 206.00 L 169.50 224.00 A 120.50 120.50 0 0 0 290.00 344.50 L 768.00 344.50 A 129.50 129.50 0 0 1 768.00 603.50 L 352.00 603.50 A 129.50 129.50 0 0 1 222.50 474.00" stroke="var(--g1)" stroke-width="3.3" stroke-opacity="0.78" stroke-linecap="round" fill="none" class=""/>
+    </a>
+    <a href="https://github.com/Harrypatria/Basic-to-Advanced-Tutorial-of-Network-Analytics-with-NetworkX" target="_blank" rel="noopener noreferrer" class="track-link">
+      <title>Basic-to-Advanced-Tutorial-of-Network-Analytics-with-NetworkX — ★12 · ⑂4 · Open on GitHub</title>
+      <path d="M 181.00 206.00 L 181.00 224.00 A 109.00 109.00 0 0 0 290.00 333.00 L 768.00 333.00 A 141.00 141.00 0 0 1 768.00 615.00 L 352.00 615.00 A 141.00 141.00 0 0 1 211.00 474.00" stroke="var(--g1)" stroke-width="2.2" stroke-opacity="0.78" stroke-linecap="round" fill="none" class=""/>
+    </a>
+    <a href="https://github.com/Harrypatria/Basic-to-Advanced-Optimization-Tutorial-with-PuLP-Python" target="_blank" rel="noopener noreferrer" class="track-link">
+      <title>Basic-to-Advanced-Optimization-Tutorial-with-PuLP-Python — ★31 · ⑂7 · Open on GitHub</title>
+      <path d="M 192.50 206.00 L 192.50 224.00 A 97.50 97.50 0 0 0 290.00 321.50 L 768.00 321.50 A 152.50 152.50 0 0 1 768.00 626.50 L 352.00 626.50 A 152.50 152.50 0 0 1 199.50 474.00" stroke="var(--g2)" stroke-width="3.3" stroke-opacity="0.65" stroke-linecap="round" fill="none" class=""/>
+    </a>
+    <a href="https://github.com/Harrypatria/EV-Optimization-Charging-Station" target="_blank" rel="noopener noreferrer" class="track-link">
+      <title>EV-Optimization-Charging-Station — ★8 · ⑂0 · Open on GitHub</title>
+      <path d="M 204.00 206.00 L 204.00 224.00 A 86.00 86.00 0 0 0 290.00 310.00 L 768.00 310.00 A 164.00 164.00 0 0 1 768.00 638.00 L 352.00 638.00 A 164.00 164.00 0 0 1 188.00 474.00" stroke="var(--g2)" stroke-width="2.2" stroke-opacity="0.65" stroke-linecap="round" fill="none" class=""/>
+    </a>
+    <a href="https://github.com/Harrypatria/Awesome-fullstack-prediction-app-" target="_blank" rel="noopener noreferrer" class="track-link">
+      <title>Awesome-fullstack-prediction-app- — ★13 · ⑂55 · Open on GitHub</title>
+      <path d="M 215.50 206.00 L 215.50 224.00 A 74.50 74.50 0 0 0 290.00 298.50 L 768.00 298.50 A 175.50 175.50 0 0 1 768.00 649.50 L 352.00 649.50 A 175.50 175.50 0 0 1 176.50 474.00" stroke="var(--g3)" stroke-width="3.3" stroke-opacity="0.65" stroke-linecap="round" fill="none" class=""/>
+    </a>
+    <a href="https://github.com/Harrypatria/ExplainableAI" target="_blank" rel="noopener noreferrer" class="track-link">
+      <title>ExplainableAI — ★9 · ⑂0 · Open on GitHub</title>
+      <path d="M 227.00 206.00 L 227.00 224.00 A 63.00 63.00 0 0 0 290.00 287.00 L 768.00 287.00 A 187.00 187.00 0 0 1 768.00 661.00 L 352.00 661.00 A 187.00 187.00 0 0 1 165.00 474.00" stroke="var(--g4)" stroke-width="2.2" stroke-opacity="0.65" stroke-linecap="round" fill="none" class=""/>
+    </a>
+    <a href="https://github.com/Harrypatria/500-AI-Machine-Learning-Optimisation-RAG-in-Energy-Industry" target="_blank" rel="noopener noreferrer" class="track-link">
+      <title>500-AI-Machine-Learning-Optimisation-RAG-in-Energy-Industry — ★6 · ⑂3 · Open on GitHub</title>
+      <path d="M 238.50 206.00 L 238.50 224.00 A 51.50 51.50 0 0 0 290.00 275.50 L 768.00 275.50 A 198.50 198.50 0 0 1 768.00 672.50 L 352.00 672.50 A 198.50 198.50 0 0 1 153.50 474.00" stroke="var(--g4)" stroke-width="2.2" stroke-opacity="0.65" stroke-linecap="round" fill="none" class=""/>
+    </a>
+    <a href="https://github.com/Harrypatria/senior-fde" target="_blank" rel="noopener noreferrer" class="track-link">
+      <title>senior-fde · Last pushed 2026-12-25</title>
+      <circle cx="280.00" cy="474.00" r="4.8" fill="var(--accent)" stroke="var(--accent)" stroke-width="1.6"/>
+    </a>
+    <a href="https://github.com/Harrypatria/Agentic-AI-Masterclass-Handbook-Usecases-Convergeni" target="_blank" rel="noopener noreferrer" class="track-link">
+      <title>Agentic-AI-Masterclass-Handbook-Usecases-Convergeni · Last pushed 2026-10-24</title>
+      <circle cx="268.50" cy="474.00" r="3.6" fill="var(--accent)" stroke="var(--accent)" stroke-width="1.6"/>
+    </a>
+    <a href="https://github.com/Harrypatria/proof-cv" target="_blank" rel="noopener noreferrer" class="track-link">
+      <title>proof-cv · Last pushed 2026-12-24</title>
+      <circle cx="257.00" cy="474.00" r="3.6" fill="var(--accent)" stroke="var(--accent)" stroke-width="1.6"/>
+    </a>
+    <a href="https://github.com/Harrypatria/Python_MasterClass" target="_blank" rel="noopener noreferrer" class="track-link">
+      <title>Python_MasterClass · Last pushed 2025-11-17</title>
+      <circle cx="245.50" cy="474.00" r="3.6" fill="var(--node-bg)" stroke="var(--g1)" stroke-width="1.6"/>
+    </a>
+    <a href="https://github.com/Harrypatria/SQLite_Advanced_Tutorial_Google_Colab" target="_blank" rel="noopener noreferrer" class="track-link">
+      <title>SQLite_Advanced_Tutorial_Google_Colab · Last pushed 2026-10-12</title>
+      <circle cx="234.00" cy="474.00" r="3.6" fill="var(--g1)" stroke="var(--g1)" stroke-width="1.6"/>
+    </a>
+    <a href="https://github.com/Harrypatria/data_science_handbook_lengkap_berbahasa_Indonesia" target="_blank" rel="noopener noreferrer" class="track-link">
+      <title>data_science_handbook_lengkap_berbahasa_Indonesia · Last pushed 2026-09-27</title>
+      <circle cx="222.50" cy="474.00" r="3.6" fill="var(--g1)" stroke="var(--g1)" stroke-width="1.6"/>
+    </a>
+    <a href="https://github.com/Harrypatria/Basic-to-Advanced-Tutorial-of-Network-Analytics-with-NetworkX" target="_blank" rel="noopener noreferrer" class="track-link">
+      <title>Basic-to-Advanced-Tutorial-of-Network-Analytics-with-NetworkX · Last pushed 2025-10-21</title>
+      <circle cx="211.00" cy="474.00" r="3.6" fill="var(--node-bg)" stroke="var(--g1)" stroke-width="1.6"/>
+    </a>
+    <a href="https://github.com/Harrypatria/Basic-to-Advanced-Optimization-Tutorial-with-PuLP-Python" target="_blank" rel="noopener noreferrer" class="track-link">
+      <title>Basic-to-Advanced-Optimization-Tutorial-with-PuLP-Python · Last pushed 2025-11-24</title>
+      <circle cx="199.50" cy="474.00" r="3.6" fill="var(--node-bg)" stroke="var(--g2)" stroke-width="1.6"/>
+    </a>
+    <a href="https://github.com/Harrypatria/EV-Optimization-Charging-Station" target="_blank" rel="noopener noreferrer" class="track-link">
+      <title>EV-Optimization-Charging-Station · Last pushed 2023-03-01</title>
+      <circle cx="188.00" cy="474.00" r="3.6" fill="var(--node-bg)" stroke="var(--g2)" stroke-width="1.6"/>
+    </a>
+    <a href="https://github.com/Harrypatria/Awesome-fullstack-prediction-app-" target="_blank" rel="noopener noreferrer" class="track-link">
+      <title>Awesome-fullstack-prediction-app- · Last pushed 2026-06-27</title>
+      <circle cx="176.50" cy="474.00" r="3.6" fill="var(--g3)" stroke="var(--g3)" stroke-width="1.6"/>
+    </a>
+    <a href="https://github.com/Harrypatria/ExplainableAI" target="_blank" rel="noopener noreferrer" class="track-link">
+      <title>ExplainableAI · Last pushed 2025-04-25</title>
+      <circle cx="165.00" cy="474.00" r="3.6" fill="var(--node-bg)" stroke="var(--g4)" stroke-width="1.6"/>
+    </a>
+    <a href="https://github.com/Harrypatria/500-AI-Machine-Learning-Optimisation-RAG-in-Energy-Industry" target="_blank" rel="noopener noreferrer" class="track-link">
+      <title>500-AI-Machine-Learning-Optimisation-RAG-in-Energy-Industry · Last pushed 2026-02-22</title>
+      <circle cx="153.50" cy="474.00" r="3.6" fill="var(--g4)" stroke="var(--g4)" stroke-width="1.6"/>
+    </a>
+  </g>
+
+  <!-- Era Divider & Zero-Crossing Flagship Callout -->
+  <g>
+    <!-- Iconic "2019 → 2026" vertical era marker (mirrors "Season 1 ▸" in reference) -->
+    <text x="532" y="254" text-anchor="middle" class="f-mono c-muted" font-size="9.2" font-weight="600" letter-spacing="0.06em">2019–2026 ▸</text>
+    <line x1="532" y1="262" x2="532" y2="271" stroke="var(--g2)" stroke-width="1"/>
+
+    <!-- Zero-crossing flagship highlight directly attached to innermost track 0 (senior-fde) -->
+    <a href="https://github.com/Harrypatria/senior-fde" target="_blank" rel="noopener noreferrer" class="track-link">
+      <circle cx="532" cy="402.0" r="5.5" fill="var(--accent)" stroke="var(--node-bg)" stroke-width="1.8" class="hero-dot"/>
+      <line x1="532" y1="408" x2="532" y2="444" stroke="var(--accent)" stroke-width="1.2"/>
+      <text x="532" y="460" text-anchor="middle" class="f-sans c-accent" font-size="13.5" font-weight="800" letter-spacing="-0.01em">senior-fde ↗</text>
+      <text x="532" y="476" text-anchor="middle" class="f-mono c-ink2" font-size="9.2">149★ · 65⑂ · #1 Flagship Skill</text>
+      <text x="532" y="490" text-anchor="middle" class="f-mono c-muted" font-size="8.4">27% of all stars · Active Dec 2026</text>
+    </a>
+
+    <!-- Clean bottom-tip anchor caption (mirrors "Jon Snow is Fine" / "Stannis Killed"!) -->
+    <text x="290" y="452" text-anchor="middle" class="f-mono c-accent" font-size="8.3" font-weight="700">Sf (149★)</text>
+    <line x1="290" y1="457" x2="290" y2="467" stroke="var(--accent)" stroke-width="1"/>
+    <text x="163" y="452" text-anchor="middle" class="f-mono c-muted" font-size="8.0">2026 Active</text>
+    <line x1="163" y1="457" x2="163" y2="467" stroke="var(--g4)" stroke-width="0.9"/>
+  </g>
+
+  <!-- Right-Gutter Clickable Track Index (x=990..1174) -->
+  <g>
+    <text x="990" y="266" class="f-mono c-muted" font-size="9" font-weight="600" letter-spacing="0.06em">CLICKABLE TRACKS (★ / ⑂)</text>
+    <line x1="990" y1="274" x2="1174" y2="274" class="s-rule" stroke-width="0.9"/>
+    <a href="https://github.com/Harrypatria/senior-fde" target="_blank" rel="noopener noreferrer" class="track-link">
+      <title>Open senior-fde on GitHub</title>
+      <circle cx="994" cy="291" r="3.4" fill="var(--accent)" stroke="var(--accent)" stroke-width="1.4"/>
+      <text x="1004" y="294" class="f-sans c-accent" font-size="9.6" font-weight="700">senior-fde</text>
+      <text x="1174" y="294" text-anchor="end" class="f-mono c-muted" font-size="8.5">★149 · ⑂65</text>
+      <line x1="990" y1="305" x2="1174" y2="305" class="s-rule" stroke-width="0.6"/>
+    </a>
+    <a href="https://github.com/Harrypatria/Agentic-AI-Masterclass-Handbook-Usecases-Convergeni" target="_blank" rel="noopener noreferrer" class="track-link">
+      <title>Open Agentic-AI-Masterclass-Handbook-Usecases-Convergeni on GitHub</title>
+      <circle cx="994" cy="322" r="3.4" fill="var(--accent)" stroke="var(--accent)" stroke-width="1.4"/>
+      <text x="1004" y="325" class="f-sans c-ink" font-size="9.6" font-weight="600">Agentic AI Hdbk</text>
+      <text x="1174" y="325" text-anchor="end" class="f-mono c-muted" font-size="8.5">★43 · ⑂22</text>
+      <line x1="990" y1="336" x2="1174" y2="336" class="s-rule" stroke-width="0.6"/>
+    </a>
+    <a href="https://github.com/Harrypatria/proof-cv" target="_blank" rel="noopener noreferrer" class="track-link">
+      <title>Open proof-cv on GitHub</title>
+      <circle cx="994" cy="353" r="3.4" fill="var(--accent)" stroke="var(--accent)" stroke-width="1.4"/>
+      <text x="1004" y="356" class="f-sans c-ink2" font-size="9.6" font-weight="600">proof-cv</text>
+      <text x="1174" y="356" text-anchor="end" class="f-mono c-muted" font-size="8.5">★16 · ⑂5</text>
+      <line x1="990" y1="367" x2="1174" y2="367" class="s-rule" stroke-width="0.6"/>
+    </a>
+    <a href="https://github.com/Harrypatria/Python_MasterClass" target="_blank" rel="noopener noreferrer" class="track-link">
+      <title>Open Python_MasterClass on GitHub</title>
+      <circle cx="994" cy="384" r="3.4" fill="var(--node-bg)" stroke="var(--g1)" stroke-width="1.4"/>
+      <text x="1004" y="387" class="f-sans c-ink2" font-size="9.6" font-weight="600">Python MC</text>
+      <text x="1174" y="387" text-anchor="end" class="f-mono c-muted" font-size="8.5">★34 · ⑂9</text>
+      <line x1="990" y1="398" x2="1174" y2="398" class="s-rule" stroke-width="0.6"/>
+    </a>
+    <a href="https://github.com/Harrypatria/SQLite_Advanced_Tutorial_Google_Colab" target="_blank" rel="noopener noreferrer" class="track-link">
+      <title>Open SQLite_Advanced_Tutorial_Google_Colab on GitHub</title>
+      <circle cx="994" cy="415" r="3.4" fill="var(--g1)" stroke="var(--g1)" stroke-width="1.4"/>
+      <text x="1004" y="418" class="f-sans c-ink2" font-size="9.6" font-weight="600">SQLite Colab</text>
+      <text x="1174" y="418" text-anchor="end" class="f-mono c-muted" font-size="8.5">★28 · ⑂4</text>
+      <line x1="990" y1="429" x2="1174" y2="429" class="s-rule" stroke-width="0.6"/>
+    </a>
+    <a href="https://github.com/Harrypatria/data_science_handbook_lengkap_berbahasa_Indonesia" target="_blank" rel="noopener noreferrer" class="track-link">
+      <title>Open data_science_handbook_lengkap_berbahasa_Indonesia on GitHub</title>
+      <circle cx="994" cy="446" r="3.4" fill="var(--g1)" stroke="var(--g1)" stroke-width="1.4"/>
+      <text x="1004" y="449" class="f-sans c-ink2" font-size="9.6" font-weight="600">DS Hdbk ID</text>
+      <text x="1174" y="449" text-anchor="end" class="f-mono c-muted" font-size="8.5">★15 · ⑂25</text>
+      <line x1="990" y1="460" x2="1174" y2="460" class="s-rule" stroke-width="0.6"/>
+    </a>
+    <a href="https://github.com/Harrypatria/Basic-to-Advanced-Tutorial-of-Network-Analytics-with-NetworkX" target="_blank" rel="noopener noreferrer" class="track-link">
+      <title>Open Basic-to-Advanced-Tutorial-of-Network-Analytics-with-NetworkX on GitHub</title>
+      <circle cx="994" cy="477" r="3.4" fill="var(--node-bg)" stroke="var(--g1)" stroke-width="1.4"/>
+      <text x="1004" y="480" class="f-sans c-ink2" font-size="9.6" font-weight="600">NetworkX</text>
+      <text x="1174" y="480" text-anchor="end" class="f-mono c-muted" font-size="8.5">★12 · ⑂4</text>
+      <line x1="990" y1="491" x2="1174" y2="491" class="s-rule" stroke-width="0.6"/>
+    </a>
+    <a href="https://github.com/Harrypatria/Basic-to-Advanced-Optimization-Tutorial-with-PuLP-Python" target="_blank" rel="noopener noreferrer" class="track-link">
+      <title>Open Basic-to-Advanced-Optimization-Tutorial-with-PuLP-Python on GitHub</title>
+      <circle cx="994" cy="508" r="3.4" fill="var(--node-bg)" stroke="var(--g2)" stroke-width="1.4"/>
+      <text x="1004" y="511" class="f-sans c-ink2" font-size="9.6" font-weight="600">PuLP Optim.</text>
+      <text x="1174" y="511" text-anchor="end" class="f-mono c-muted" font-size="8.5">★31 · ⑂7</text>
+      <line x1="990" y1="522" x2="1174" y2="522" class="s-rule" stroke-width="0.6"/>
+    </a>
+    <a href="https://github.com/Harrypatria/EV-Optimization-Charging-Station" target="_blank" rel="noopener noreferrer" class="track-link">
+      <title>Open EV-Optimization-Charging-Station on GitHub</title>
+      <circle cx="994" cy="539" r="3.4" fill="var(--node-bg)" stroke="var(--g2)" stroke-width="1.4"/>
+      <text x="1004" y="542" class="f-sans c-ink2" font-size="9.6" font-weight="600">EV Charging</text>
+      <text x="1174" y="542" text-anchor="end" class="f-mono c-muted" font-size="8.5">★8 · ⑂0</text>
+      <line x1="990" y1="553" x2="1174" y2="553" class="s-rule" stroke-width="0.6"/>
+    </a>
+    <a href="https://github.com/Harrypatria/Awesome-fullstack-prediction-app-" target="_blank" rel="noopener noreferrer" class="track-link">
+      <title>Open Awesome-fullstack-prediction-app- on GitHub</title>
+      <circle cx="994" cy="570" r="3.4" fill="var(--g3)" stroke="var(--g3)" stroke-width="1.4"/>
+      <text x="1004" y="573" class="f-sans c-ink2" font-size="9.6" font-weight="600">Fullstack App</text>
+      <text x="1174" y="573" text-anchor="end" class="f-mono c-muted" font-size="8.5">★13 · ⑂55</text>
+      <line x1="990" y1="584" x2="1174" y2="584" class="s-rule" stroke-width="0.6"/>
+    </a>
+    <a href="https://github.com/Harrypatria/ExplainableAI" target="_blank" rel="noopener noreferrer" class="track-link">
+      <title>Open ExplainableAI on GitHub</title>
+      <circle cx="994" cy="601" r="3.4" fill="var(--node-bg)" stroke="var(--g4)" stroke-width="1.4"/>
+      <text x="1004" y="604" class="f-sans c-ink2" font-size="9.6" font-weight="600">Explainable AI</text>
+      <text x="1174" y="604" text-anchor="end" class="f-mono c-muted" font-size="8.5">★9 · ⑂0</text>
+      <line x1="990" y1="615" x2="1174" y2="615" class="s-rule" stroke-width="0.6"/>
+    </a>
+    <a href="https://github.com/Harrypatria/500-AI-Machine-Learning-Optimisation-RAG-in-Energy-Industry" target="_blank" rel="noopener noreferrer" class="track-link">
+      <title>Open 500-AI-Machine-Learning-Optimisation-RAG-in-Energy-Industry on GitHub</title>
+      <circle cx="994" cy="632" r="3.4" fill="var(--g4)" stroke="var(--g4)" stroke-width="1.4"/>
+      <text x="1004" y="635" class="f-sans c-ink2" font-size="9.6" font-weight="600">Energy RAG</text>
+      <text x="1174" y="635" text-anchor="end" class="f-mono c-muted" font-size="8.5">★6 · ⑂3</text>
+      <line x1="990" y1="646" x2="1174" y2="646" class="s-rule" stroke-width="0.6"/>
+    </a>
+  </g>
+
+  <!-- Lower-Left Compact Scale Key -->
+  <g transform="translate(26, 540)" class="f-mono c-muted" font-size="8.4">
+    <text x="0" y="0" font-weight="700" class="c-ink2">READING THE S-CURVE</text>
+    <line x1="0" y1="10" x2="118" y2="10" class="s-rule" stroke-width="0.8"/>
+    <text x="0" y="26">Top bars → stars (sqrt)</text>
+    <text x="0" y="42">Bands → 5 domain sigils</text>
+    <text x="0" y="58">Arcs → concentric paths</text>
+    <text x="0" y="74">Tips → 2026 release state</text>
+  </g>
+
+  <!-- Bottom rule & credit -->
+  <line x1="26" y1="700" x2="1174" y2="700" class="s-rule" stroke-width="0.9"/>
+  <text x="26" y="720" class="f-mono c-muted" font-size="9">Layout adapted from Adam McCann's Game of Thrones S-curve visualization (Tableau Public / DuelingData) · Live GitHub REST data</text>
+  <text x="1174" y="720" text-anchor="end" class="f-mono c-muted" font-size="9">github.com/Harrypatria · 108 original · 558★ · 225⑂</text>
+</svg>
