@@ -111,8 +111,6 @@ Kurniawan, A., Patria, H., et al. (2022). Feature Selection and Sensitivity Anal
 
 </details>
 
-<details>
-<summary><strong>Stack</strong></summary>
 
 <br/>
 
@@ -137,10 +135,5 @@ Kurniawan, A., Patria, H., et al. (2022). Feature Selection and Sensitivity Anal
 
 </div>
 
-</details>
-
 <br/>
 
-<div align="center">
-  <img src="./assets/footer-wave.svg" alt="Dr. Harry Patria, PhD, PMP, PMI-CPMAI — Patria & Co. & Convergeni" width="100%" />
-</div>
