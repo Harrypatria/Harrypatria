@@ -1,0 +1,230 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" fill="none" role="img" aria-labelledby="hb-t hb-d">
+  <title id="hb-t">Harry Patria — Open-Source AI &amp; Analytics</title>
+  <desc id="hb-d">Editorial masthead with bidirectional Arc Sankey of flagship GitHub repositories, live totals, leadership metrics, and direct Star/Follow actions.</desc>
+  <defs>
+    <style>
+      :root {
+        --ink: #F4F4F5; --ink-2: #D4D4D8; --muted: #A1A1AA;
+        --rule: rgba(161,161,170,0.22); --track: rgba(161,161,170,0.14);
+        --node-bg: #0D1117; --sigil-bg: rgba(161,161,170,0.06);
+        --g1: #D4D4D8; --g2: #A1A1AA; --g3: #71717A; --g4: #52525B;
+        --accent: #38BDF8; --accent-soft: rgba(56,189,248,0.11);
+      }
+      @media (prefers-color-scheme: light) {
+        :root {
+          --ink: #09090B; --ink-2: #27272A; --muted: #52525B;
+          --rule: rgba(24,24,27,0.14); --track: rgba(24,24,27,0.08);
+          --node-bg: #FFFFFF; --sigil-bg: rgba(24,24,27,0.04);
+          --g1: #27272A; --g2: #52525B; --g3: #71717A; --g4: #A1A1AA;
+          --accent: #0284C7; --accent-soft: rgba(2,132,199,0.09);
+        }
+      }
+      .f-sans { font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif; }
+      .f-mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace; }
+      .c-ink { fill: var(--ink); } .c-ink2 { fill: var(--ink-2); }
+      .c-muted { fill: var(--muted); } .c-accent { fill: var(--accent); }
+      .s-rule { stroke: var(--rule); }
+      .svg-link { cursor: pointer; text-decoration: none; }
+      .svg-link:hover rect.btn-rect { stroke: var(--accent); }
+      .svg-link:hover circle { stroke: var(--accent); }
+      .hero-dot { animation: dotPulse 3.6s ease-in-out infinite; }
+      .hb-fine { animation: fineWave 13s cubic-bezier(0.22,1,0.36,1) infinite; }
+      .hb-arc { stroke-dasharray: 100; stroke-dashoffset: 0; animation: hbCycle 13s cubic-bezier(0.22,1,0.36,1) var(--d, 0.1s) infinite; }
+      .hb-arc.arc-flagship {
+        animation-name: hbCycle, flagPulse;
+        animation-duration: 13s, 5.2s;
+        animation-timing-function: cubic-bezier(0.22,1,0.36,1), ease-in-out;
+        animation-delay: var(--d, 0.08s), 0s;
+        animation-iteration-count: infinite, infinite;
+      }
+      .arc-flow { animation: arcMarch 9.5s linear infinite; }
+      @keyframes hbCycle {
+        0%       { stroke-dashoffset: 100; }
+        22%, 78% { stroke-dashoffset: 0; }
+        93%, 100% { stroke-dashoffset: 100; }
+      }
+      @keyframes fineWave { 0%, 100% { opacity: 0.85; } 50% { opacity: 0.42; } }
+      @keyframes dotPulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.34; } }
+      @keyframes flagPulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.72; } }
+      @keyframes arcMarch { from { stroke-dashoffset: 448; } to { stroke-dashoffset: 0; } }
+      @media (prefers-reduced-motion: reduce) {
+        .hero-dot, .hb-fine, .hb-arc, .hb-arc.arc-flagship, .arc-flow {
+          animation: none !important;
+          stroke-dashoffset: 0 !important;
+          opacity: 1 !important;
+        }
+        .arc-flow { display: none; }
+      }
+    </style>
+  </defs>
+
+  <!-- Top Editorial Eyebrow -->
+  <g transform="translate(26, 30)">
+    <circle cx="5" cy="-4" r="3.8" fill="var(--accent)" class="hero-dot"/>
+    <text x="17" y="0" class="f-mono c-muted" font-size="10" font-weight="600" letter-spacing="0.06em">OPEN-SOURCE AI · 108 ORIGINAL REPOS · 558 STARS · 282 FOLLOWERS</text>
+    <a href="https://github.com/Harrypatria" target="_blank" rel="noopener noreferrer" class="svg-link">
+      <text x="748" y="0" text-anchor="end" class="f-mono c-accent" font-size="10" font-weight="600">GITHUB.COM/HARRYPATRIA ↗</text>
+    </a>
+    <line x1="0" y1="14" x2="748" y2="14" class="s-rule" stroke-width="1"/>
+  </g>
+
+  <!-- Commanding Left Masthead -->
+  <g transform="translate(26, 0)">
+    <text x="0" y="102" class="f-sans c-ink" font-size="52" font-weight="800" letter-spacing="-0.03em">Harry Patria</text>
+    <text x="0" y="132" class="f-sans c-ink2" font-size="16.2" font-weight="600" letter-spacing="-0.01em">Stop AI coding agents from hallucinating premature code.</text>
+    <text x="0" y="155" class="f-mono c-muted" font-size="9.6">Founder, CEO &amp; Chief Data and AI · Patria &amp; Co. · Convergeni · PhD</text>
+
+    <!-- High-Conversion Direct GitHub CTA Buttons -->
+    <g transform="translate(0, 174)">
+      <a href="https://github.com/Harrypatria/senior-fde" target="_blank" rel="noopener noreferrer" class="svg-link">
+        <rect x="0" y="0" width="212" height="34" rx="6" fill="var(--accent-soft)" stroke="var(--accent)" stroke-width="1.4" class="btn-rect"/>
+        <text x="16" y="21" class="f-mono c-accent" font-size="10.2" font-weight="700">★  Star senior-fde · 149</text>
+      </a>
+      <a href="https://github.com/Harrypatria" target="_blank" rel="noopener noreferrer" class="svg-link">
+        <rect x="224" y="0" width="214" height="34" rx="6" fill="var(--sigil-bg)" stroke="var(--g2)" stroke-width="1.1" class="btn-rect"/>
+        <text x="240" y="21" class="f-mono c-ink" font-size="10.2" font-weight="600">+  Follow @Harrypatria ↗</text>
+      </a>
+    </g>
+
+    <line x1="0" y1="226" x2="748" y2="226" class="s-rule" stroke-width="1"/>
+
+    <!-- Unboxed 4-Column Impact Ledger (non-duplicated metrics) -->
+    <g transform="translate(0, 264)">
+      <text x="0" y="0" class="f-sans c-accent" font-size="25" font-weight="800" letter-spacing="-0.02em">18+ yrs</text>
+      <text x="0" y="19" class="f-mono c-muted" font-size="9.5">AI Leadership</text>
+      <line x1="172" y1="-20" x2="172" y2="22" class="s-rule" stroke-width="1"/>
+
+      <g transform="translate(194, 0)">
+        <text x="0" y="0" class="f-sans c-ink" font-size="25" font-weight="800" letter-spacing="-0.02em">3,000+</text>
+        <text x="0" y="19" class="f-mono c-muted" font-size="9.5">Users Trained</text>
+      </g>
+      <line x1="364" y1="-20" x2="364" y2="22" class="s-rule" stroke-width="1"/>
+
+      <g transform="translate(386, 0)">
+        <text x="0" y="0" class="f-sans c-ink" font-size="25" font-weight="800" letter-spacing="-0.02em">200+</text>
+        <text x="0" y="19" class="f-mono c-muted" font-size="9.5">Corporate Clients</text>
+      </g>
+      <line x1="556" y1="-20" x2="556" y2="22" class="s-rule" stroke-width="1"/>
+
+      <g transform="translate(578, 0)">
+        <text x="0" y="0" class="f-sans c-ink" font-size="25" font-weight="800" letter-spacing="-0.02em">300+</text>
+        <text x="0" y="19" class="f-mono c-muted" font-size="9.5">Data &amp; AI Use Cases</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- Right Bidirectional Arc Sankey (Monochrome Zinc Gradation + Sky-Blue Flagship) -->
+  <g>
+    <!-- Horizontal baseline axis -->
+    <line x1="845.0" y1="156.0" x2="1127.0" y2="156.0" class="s-rule" stroke-width="1"/>
+
+    <!-- Fine Secondary Lattice Arcs (Upper and Lower Semicircles) -->
+    <g class="hb-fine">
+    <path d="M 845.00 156.00 A 23.50 23.50 0 0 0 892.00 156.00" stroke="var(--accent)" stroke-width="1.25" stroke-opacity="0.34"/>
+    <path d="M 845.00 156.00 A 47.00 47.00 0 0 0 939.00 156.00" stroke="var(--accent)" stroke-width="1.25" stroke-opacity="0.34"/>
+    <path d="M 845.00 156.00 A 70.50 70.50 0 0 1 986.00 156.00" stroke="var(--accent)" stroke-width="1.45" stroke-opacity="0.42"/>
+    <path d="M 845.00 156.00 A 94.00 94.00 0 0 1 1033.00 156.00" stroke="var(--accent)" stroke-width="1.45" stroke-opacity="0.42"/>
+    <path d="M 845.00 156.00 A 94.00 94.00 0 0 0 1033.00 156.00" stroke="var(--accent)" stroke-width="1.25" stroke-opacity="0.34"/>
+    <path d="M 845.00 156.00 A 117.50 117.50 0 0 1 1080.00 156.00" stroke="var(--accent)" stroke-width="1.45" stroke-opacity="0.42"/>
+    <path d="M 845.00 156.00 A 117.50 117.50 0 0 0 1080.00 156.00" stroke="var(--accent)" stroke-width="1.25" stroke-opacity="0.34"/>
+    <path d="M 892.00 156.00 A 23.50 23.50 0 0 1 939.00 156.00" stroke="var(--g2)" stroke-width="1.05" stroke-opacity="0.28"/>
+    <path d="M 892.00 156.00 A 47.00 47.00 0 0 0 986.00 156.00" stroke="var(--g3)" stroke-width="1.00" stroke-opacity="0.25"/>
+    <path d="M 892.00 156.00 A 70.50 70.50 0 0 1 1033.00 156.00" stroke="var(--g3)" stroke-width="1.05" stroke-opacity="0.22"/>
+    <path d="M 892.00 156.00 A 94.00 94.00 0 0 1 1080.00 156.00" stroke="var(--g3)" stroke-width="0.80" stroke-opacity="0.22"/>
+    <path d="M 892.00 156.00 A 117.50 117.50 0 0 1 1127.00 156.00" stroke="var(--g3)" stroke-width="0.80" stroke-opacity="0.22"/>
+    <path d="M 892.00 156.00 A 117.50 117.50 0 0 0 1127.00 156.00" stroke="var(--g4)" stroke-width="0.75" stroke-opacity="0.20"/>
+    <path d="M 939.00 156.00 A 23.50 23.50 0 0 1 986.00 156.00" stroke="var(--g2)" stroke-width="1.05" stroke-opacity="0.28"/>
+    <path d="M 939.00 156.00 A 47.00 47.00 0 0 0 1033.00 156.00" stroke="var(--g3)" stroke-width="1.00" stroke-opacity="0.25"/>
+    <path d="M 939.00 156.00 A 70.50 70.50 0 0 1 1080.00 156.00" stroke="var(--g3)" stroke-width="1.05" stroke-opacity="0.22"/>
+    <path d="M 939.00 156.00 A 70.50 70.50 0 0 0 1080.00 156.00" stroke="var(--g3)" stroke-width="1.00" stroke-opacity="0.25"/>
+    <path d="M 939.00 156.00 A 94.00 94.00 0 0 1 1127.00 156.00" stroke="var(--g3)" stroke-width="0.80" stroke-opacity="0.22"/>
+    <path d="M 939.00 156.00 A 94.00 94.00 0 0 0 1127.00 156.00" stroke="var(--g4)" stroke-width="0.75" stroke-opacity="0.20"/>
+    <path d="M 986.00 156.00 A 23.50 23.50 0 0 1 1033.00 156.00" stroke="var(--g2)" stroke-width="1.05" stroke-opacity="0.28"/>
+    <path d="M 986.00 156.00 A 47.00 47.00 0 0 0 1080.00 156.00" stroke="var(--g3)" stroke-width="1.00" stroke-opacity="0.25"/>
+    <path d="M 986.00 156.00 A 70.50 70.50 0 0 1 1127.00 156.00" stroke="var(--g3)" stroke-width="1.05" stroke-opacity="0.22"/>
+    <path d="M 1033.00 156.00 A 23.50 23.50 0 0 1 1080.00 156.00" stroke="var(--g2)" stroke-width="1.05" stroke-opacity="0.28"/>
+    <path d="M 1033.00 156.00 A 47.00 47.00 0 0 0 1127.00 156.00" stroke="var(--g3)" stroke-width="1.00" stroke-opacity="0.25"/>
+    <path d="M 1080.00 156.00 A 23.50 23.50 0 0 0 1127.00 156.00" stroke="var(--g3)" stroke-width="1.00" stroke-opacity="0.25"/>
+    <path d="M 845.00 153.50 A 94.00 94.00 0 0 1 1033.00 153.50" stroke="var(--accent)" stroke-width="0.90" stroke-opacity="0.22"/>
+    <path d="M 845.00 154.00 A 117.50 117.50 0 0 1 1080.00 154.00" stroke="var(--accent)" stroke-width="1.00" stroke-opacity="0.28"/>
+    <path d="M 892.00 154.00 A 117.50 117.50 0 0 1 1127.00 154.00" stroke="var(--g2)" stroke-width="0.90" stroke-opacity="0.22"/>
+    <path d="M 939.00 157.50 A 94.00 94.00 0 0 1 1127.00 157.50" stroke="var(--g3)" stroke-width="0.80" stroke-opacity="0.20"/>
+    <path d="M 845.00 158.00 A 94.00 94.00 0 0 0 1033.00 158.00" stroke="var(--accent)" stroke-width="0.90" stroke-opacity="0.20"/>
+    <path d="M 845.00 158.00 A 117.50 117.50 0 0 0 1080.00 158.00" stroke="var(--g2)" stroke-width="0.90" stroke-opacity="0.24"/>
+    <path d="M 939.00 157.50 A 70.50 70.50 0 0 0 1080.00 157.50" stroke="var(--g2)" stroke-width="0.95" stroke-opacity="0.24"/>
+    <path d="M 892.00 158.00 A 117.50 117.50 0 0 0 1127.00 158.00" stroke="var(--g3)" stroke-width="0.85" stroke-opacity="0.22"/>
+    </g>
+
+    <!-- Weighted Major Flow Ribbons -->
+    <path pathLength="100" style="--d:0.08s" d="M 845.00 156.00 A 23.50 23.50 0 0 1 892.00 156.00" stroke="var(--accent)" stroke-width="9.5" stroke-opacity="0.88" stroke-linecap="butt" class="arc-flagship hb-arc"/>
+    <path pathLength="100" style="--d:0.16s" d="M 845.00 156.00 A 47.00 47.00 0 0 1 939.00 156.00" stroke="var(--accent)" stroke-width="5.2" stroke-opacity="0.72" stroke-linecap="butt" class="arc-flagship hb-arc"/>
+    <path pathLength="100" style="--d:0.24s" d="M 845.00 156.00 A 141.00 141.00 0 0 1 1127.00 156.00" stroke="var(--accent)" stroke-width="3.4" stroke-opacity="0.86" stroke-linecap="butt" class="arc-flagship hb-arc"/>
+    <path pathLength="100" style="--d:0.32s" class="hb-arc" d="M 892.00 156.00 A 47.00 47.00 0 0 1 986.00 156.00" stroke="var(--g1)" stroke-width="6.2" stroke-opacity="0.42" stroke-linecap="butt"/>
+    <path pathLength="100" style="--d:0.40s" class="hb-arc" d="M 939.00 156.00 A 47.00 47.00 0 0 1 1033.00 156.00" stroke="var(--g2)" stroke-width="4.6" stroke-opacity="0.38" stroke-linecap="butt"/>
+    <path pathLength="100" style="--d:0.48s" class="hb-arc" d="M 1033.00 156.00 A 47.00 47.00 0 0 1 1127.00 156.00" stroke="var(--g1)" stroke-width="7.8" stroke-opacity="0.44" stroke-linecap="butt"/>
+    <path pathLength="100" style="--d:0.56s" class="hb-arc" d="M 986.00 156.00 A 47.00 47.00 0 0 1 1080.00 156.00" stroke="var(--g2)" stroke-width="3.8" stroke-opacity="0.34" stroke-linecap="butt"/>
+    <path pathLength="100" style="--d:0.64s" class="hb-arc" d="M 1080.00 156.00 A 23.50 23.50 0 0 1 1127.00 156.00" stroke="var(--g1)" stroke-width="4.8" stroke-opacity="0.36" stroke-linecap="butt"/>
+    <path pathLength="100" style="--d:0.72s" d="M 845.00 156.00 A 70.50 70.50 0 0 0 986.00 156.00" stroke="var(--accent)" stroke-width="4.2" stroke-opacity="0.56" stroke-linecap="butt" class="arc-flagship hb-arc"/>
+    <path pathLength="100" style="--d:0.80s" class="hb-arc" d="M 892.00 156.00 A 23.50 23.50 0 0 0 939.00 156.00" stroke="var(--g1)" stroke-width="7.2" stroke-opacity="0.36" stroke-linecap="butt"/>
+    <path pathLength="100" style="--d:0.88s" class="hb-arc" d="M 892.00 156.00 A 94.00 94.00 0 0 0 1080.00 156.00" stroke="var(--g1)" stroke-width="6.6" stroke-opacity="0.44" stroke-linecap="butt"/>
+    <path pathLength="100" style="--d:0.96s" class="hb-arc" d="M 939.00 156.00 A 23.50 23.50 0 0 0 986.00 156.00" stroke="var(--g2)" stroke-width="5.6" stroke-opacity="0.34" stroke-linecap="butt"/>
+    <path pathLength="100" style="--d:1.04s" class="hb-arc" d="M 986.00 156.00 A 23.50 23.50 0 0 0 1033.00 156.00" stroke="var(--g2)" stroke-width="4.0" stroke-opacity="0.32" stroke-linecap="butt"/>
+    <path pathLength="100" style="--d:1.12s" class="hb-arc" d="M 986.00 156.00 A 70.50 70.50 0 0 0 1127.00 156.00" stroke="var(--g1)" stroke-width="5.4" stroke-opacity="0.40" stroke-linecap="butt"/>
+    <path pathLength="100" style="--d:1.20s" class="hb-arc" d="M 1033.00 156.00 A 23.50 23.50 0 0 0 1080.00 156.00" stroke="var(--g2)" stroke-width="6.4" stroke-opacity="0.38" stroke-linecap="butt"/>
+    <path pathLength="100" style="--d:1.28s" class="hb-arc" d="M 845.00 156.00 A 141.00 141.00 0 0 0 1127.00 156.00" stroke="var(--g2)" stroke-width="2.6" stroke-opacity="0.48" stroke-linecap="butt"/>
+    <path pathLength="100" style="--d:1.36s" class="hb-arc" d="M 892.00 156.00 A 70.50 70.50 0 0 0 1033.00 156.00" stroke="var(--g2)" stroke-width="4.8" stroke-opacity="0.34" stroke-linecap="butt"/>
+
+    <!-- Calm Flowing Signal Pulse along outer flagship arc -->
+    <path d="M 845.00 156.00 A 141.00 141.00 0 0 1 1127.00 156.00" stroke="var(--accent)" stroke-width="2.0" stroke-linecap="round" stroke-dasharray="28 420" class="arc-flow"/>
+
+    <!-- Crisp Circular Repository Nodes (masking arc endpoints cleanly) -->
+    <a href="https://github.com/Harrypatria/senior-fde" target="_blank" rel="noopener noreferrer" class="svg-link">
+      <title>senior-fde · 149★, 65⑂ — Open on GitHub</title>
+      <circle cx="845.0" cy="156.0" r="24.0" stroke="var(--accent)" stroke-width="1.0" stroke-opacity="0.45" class="hero-dot"/>
+      <circle cx="845.0" cy="156.0" r="19.5" fill="var(--node-bg)" stroke="var(--accent)" stroke-width="1.5"/>
+      <text x="845.0" y="154.5" text-anchor="middle" class="f-sans c-accent" font-size="8.6" font-weight="700">FDE</text>
+      <text x="845.0" y="165.0" text-anchor="middle" class="f-mono c-accent" font-size="6.8" font-weight="600">149★</text>
+    </a>
+    <a href="https://github.com/Harrypatria/Agentic-AI-Masterclass-Handbook-Usecases-Convergeni" target="_blank" rel="noopener noreferrer" class="svg-link">
+      <title>Agentic AI Handbook · 43★, 22⑂ — Open on GitHub</title>
+      <circle cx="892.0" cy="156.0" r="19.5" fill="var(--node-bg)" stroke="var(--g2)" stroke-width="1.0"/>
+      <text x="892.0" y="154.5" text-anchor="middle" class="f-sans c-ink" font-size="8.6" font-weight="700">Agents</text>
+      <text x="892.0" y="165.0" text-anchor="middle" class="f-mono c-muted" font-size="6.8" font-weight="600">43★</text>
+    </a>
+    <a href="https://github.com/Harrypatria/Python_MasterClass" target="_blank" rel="noopener noreferrer" class="svg-link">
+      <title>Python MasterClass · 34★ — Open on GitHub</title>
+      <circle cx="939.0" cy="156.0" r="19.5" fill="var(--node-bg)" stroke="var(--g2)" stroke-width="1.0"/>
+      <text x="939.0" y="154.5" text-anchor="middle" class="f-sans c-ink" font-size="8.6" font-weight="700">Python</text>
+      <text x="939.0" y="165.0" text-anchor="middle" class="f-mono c-muted" font-size="6.8" font-weight="600">34★</text>
+    </a>
+    <a href="https://github.com/Harrypatria/Basic-to-Advanced-Optimization-Tutorial-with-PuLP-Python" target="_blank" rel="noopener noreferrer" class="svg-link">
+      <title>PuLP Optimization · 31★ — Open on GitHub</title>
+      <circle cx="986.0" cy="156.0" r="19.5" fill="var(--node-bg)" stroke="var(--g2)" stroke-width="1.0"/>
+      <text x="986.0" y="154.5" text-anchor="middle" class="f-sans c-ink" font-size="8.6" font-weight="700">PuLP</text>
+      <text x="986.0" y="165.0" text-anchor="middle" class="f-mono c-muted" font-size="6.8" font-weight="600">31★</text>
+    </a>
+    <a href="https://github.com/Harrypatria/SQLite_Advanced_Tutorial_Google_Colab" target="_blank" rel="noopener noreferrer" class="svg-link">
+      <title>SQLite Colab · 28★ — Open on GitHub</title>
+      <circle cx="1033.0" cy="156.0" r="19.5" fill="var(--node-bg)" stroke="var(--g2)" stroke-width="1.0"/>
+      <text x="1033.0" y="154.5" text-anchor="middle" class="f-sans c-ink" font-size="8.6" font-weight="700">SQLite</text>
+      <text x="1033.0" y="165.0" text-anchor="middle" class="f-mono c-muted" font-size="6.8" font-weight="600">28★</text>
+    </a>
+    <a href="https://github.com/Harrypatria/proof-cv" target="_blank" rel="noopener noreferrer" class="svg-link">
+      <title>proof-cv · 16★ — Open on GitHub</title>
+      <circle cx="1080.0" cy="156.0" r="19.5" fill="var(--node-bg)" stroke="var(--g2)" stroke-width="1.0"/>
+      <text x="1080.0" y="154.5" text-anchor="middle" class="f-sans c-ink" font-size="8.6" font-weight="700">CV</text>
+      <text x="1080.0" y="165.0" text-anchor="middle" class="f-mono c-muted" font-size="6.8" font-weight="600">16★</text>
+    </a>
+    <a href="https://github.com/Harrypatria/Awesome-fullstack-prediction-app-" target="_blank" rel="noopener noreferrer" class="svg-link">
+      <title>Fullstack Prediction App · 55⑂ — Open on GitHub</title>
+      <circle cx="1127.0" cy="156.0" r="19.5" fill="var(--node-bg)" stroke="var(--g2)" stroke-width="1.0"/>
+      <text x="1127.0" y="154.5" text-anchor="middle" class="f-sans c-ink" font-size="8.6" font-weight="700">Apps</text>
+      <text x="1127.0" y="165.0" text-anchor="middle" class="f-mono c-muted" font-size="6.8" font-weight="600">55⑂</text>
+    </a>
+
+    <!-- Micro Caption -->
+    <text x="986.0" y="309" text-anchor="middle" class="f-mono c-muted" font-size="7.2" letter-spacing="0.06em">ARC SANKEY · 558★ · 225⑂ · 108 REPOS</text>
+  </g>
+
+  <line x1="26" y1="316" x2="1174" y2="316" class="s-rule" stroke-width="1"/>
+</svg>

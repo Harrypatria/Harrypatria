@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 268" width="1200" height="268" fill="none" role="img" aria-labelledby="ap-t ap-d">
+  <title id="ap-t">PRODUCTION AGENTIC AI</title>
+  <desc id="ap-d">Six-stage sigil medallion architecture styled to match Repository Chronicle, with zero-crossing connectors and a smooth concentric feedback arc.</desc>
+  <defs>
+    <style>
+      :root {
+        --ink: #F4F4F5; --ink-2: #D4D4D8; --muted: #A1A1AA;
+        --rule: rgba(161,161,170,0.22); --track: rgba(161,161,170,0.14);
+        --node-bg: #0D1117; --sigil-bg: rgba(161,161,170,0.06);
+        --g1: #D4D4D8; --g2: #A1A1AA; --g3: #71717A; --g4: #52525B;
+        --accent: #38BDF8; --accent-soft: rgba(56,189,248,0.11);
+      }
+      @media (prefers-color-scheme: light) {
+        :root {
+          --ink: #09090B; --ink-2: #27272A; --muted: #52525B;
+          --rule: rgba(24,24,27,0.14); --track: rgba(24,24,27,0.08);
+          --node-bg: #FFFFFF; --sigil-bg: rgba(24,24,27,0.04);
+          --g1: #27272A; --g2: #52525B; --g3: #71717A; --g4: #A1A1AA;
+          --accent: #0284C7; --accent-soft: rgba(2,132,199,0.09);
+        }
+      }
+      .f-sans { font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif; }
+      .f-mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace; }
+      .c-ink { fill: var(--ink); } .c-ink2 { fill: var(--ink-2); }
+      .c-muted { fill: var(--muted); } .c-accent { fill: var(--accent); }
+      .s-rule { stroke: var(--rule); }
+      .svg-link { cursor: pointer; text-decoration: none; }
+      .svg-link:hover rect.btn-rect { stroke: var(--accent); }
+      .hero-dot { animation: dotPulse 3.2s ease-in-out infinite; }
+      .track-flagship { animation: flagPulse 4.2s ease-in-out infinite; }
+      @keyframes dotPulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.32; } }
+      @keyframes flagPulse { 0%, 100% { stroke-opacity: 0.96; } 50% { stroke-opacity: 0.62; } }
+      @media (prefers-reduced-motion: reduce) {
+        .hero-dot, .track-flagship { animation: none !important; opacity: 1 !important; stroke-opacity: 0.96 !important; }
+      }
+      /* 10s true Agentic Cycle: Forward Pass -> Hold/Evaluate -> Rewind Feedback -> Breath */
+      .ap-ring { stroke-dasharray: 100; stroke-dashoffset: 0; animation: apCycle 10s cubic-bezier(0.22,1,0.36,1) var(--d, 0s) infinite; }
+      .ap-conn { stroke-dasharray: 100; stroke-dashoffset: 0; animation: apConnCycle 10s cubic-bezier(0.22,1,0.36,1) var(--d, 0s) infinite; }
+      .ret-arc { stroke-dasharray: 6 6; animation: dashMarch 2.2s linear infinite; }
+      @keyframes apCycle {
+        0%, 3%   { stroke-dashoffset: 100; stroke-opacity: 0.35; }
+        18%, 68% { stroke-dashoffset: 0;   stroke-opacity: 1; }
+        86%, 94% { stroke-dashoffset: 100; stroke-opacity: 0.35; }
+        100%     { stroke-dashoffset: 100; stroke-opacity: 0.35; }
+      }
+      @keyframes apConnCycle {
+        0%, 4%   { stroke-dashoffset: 100; opacity: 0.2; }
+        20%, 66% { stroke-dashoffset: 0;   opacity: 1; }
+        84%, 95% { stroke-dashoffset: -100; opacity: 0.2; }
+        100%     { stroke-dashoffset: 100; opacity: 0.2; }
+      }
+      @keyframes dashMarch { to { stroke-dashoffset: -24; } }
+      @media (prefers-reduced-motion: reduce) {
+        .ap-conn, .ap-ring, .ret-arc {
+          animation: none !important;
+          stroke-dashoffset: 0 !important;
+          stroke-opacity: 1 !important;
+          opacity: 1 !important;
+        }
+      }
+    </style>
+  </defs>
+
+  <!-- Unified All-Caps Editorial Header -->
+  <g transform="translate(26, 36)">
+    <text x="0" y="0" class="f-sans c-ink" font-size="24" font-weight="800" letter-spacing="-0.03em">PRODUCTION AGENTIC AI</text>
+    <text x="1148" y="-3" text-anchor="end" class="f-mono c-muted" font-size="9.8">6 SIGIL STAGES · FEEDBACK LOOP</text>
+    <line x1="0" y1="14" x2="1148" y2="14" class="s-rule" stroke-width="1"/>
+  </g>
+
+  <!-- Gap-only connectors between circular sigils -->
+  <g>
+    <line pathLength="100" class="ap-conn" style="--d:0.22s" x1="153" y1="126" x2="279" y2="126" stroke="var(--accent)" stroke-width="1.6" stroke-linecap="round"/>
+    <polyline points="274,121.5 280,126 274,130.5" stroke="var(--accent)" stroke-width="1.5" fill="none" stroke-linejoin="round"/>
+    <line pathLength="100" class="ap-conn" style="--d:0.44s" x1="344" y1="126" x2="470" y2="126" stroke="var(--g2)" stroke-width="1.6" stroke-linecap="round"/>
+    <polyline points="465,121.5 471,126 465,130.5" stroke="var(--g2)" stroke-width="1.5" fill="none" stroke-linejoin="round"/>
+    <line pathLength="100" class="ap-conn" style="--d:0.66s" x1="535" y1="126" x2="661" y2="126" stroke="var(--g2)" stroke-width="1.6" stroke-linecap="round"/>
+    <polyline points="656,121.5 662,126 656,130.5" stroke="var(--g2)" stroke-width="1.5" fill="none" stroke-linejoin="round"/>
+    <line pathLength="100" class="ap-conn" style="--d:0.88s" x1="726" y1="126" x2="852" y2="126" stroke="var(--g2)" stroke-width="1.6" stroke-linecap="round"/>
+    <polyline points="847,121.5 853,126 847,130.5" stroke="var(--g2)" stroke-width="1.5" fill="none" stroke-linejoin="round"/>
+    <line pathLength="100" class="ap-conn" style="--d:1.10s" x1="917" y1="126" x2="1043" y2="126" stroke="var(--g2)" stroke-width="1.6" stroke-linecap="round"/>
+    <polyline points="1038,121.5 1044,126 1038,130.5" stroke="var(--g2)" stroke-width="1.5" fill="none" stroke-linejoin="round"/>
+  </g>
+
+  <!-- 6 Circular Sigil Stages -->
+  <g>
+    
+    <circle pathLength="100" class="ap-ring" style="--d:0.05s" cx="122" cy="126" r="28" fill="var(--sigil-bg)" stroke="var(--g2)" stroke-width="1.2"/>
+    <g transform="translate(122, 126)"><circle cx="0" cy="0" r="6" fill="none" stroke="var(--g2)" stroke-width="1.3"/><circle cx="0" cy="0" r="2" fill="var(--g2)"/></g>
+    <text x="122" y="88" text-anchor="middle" class="f-mono c-muted" font-size="8.6" font-weight="600">01</text>
+    <text x="122" y="172" text-anchor="middle" class="f-sans c-ink" font-size="13.5" font-weight="600">Intent</text>
+    <text x="122" y="187" text-anchor="middle" class="f-mono c-muted" font-size="8.6">Telemetry &amp; goals</text>
+    <circle cx="313" cy="126" r="36" stroke="var(--accent)" stroke-width="1" stroke-dasharray="2 4" opacity="0.6"/>
+    <circle pathLength="100" class="ap-ring" style="--d:0.27s" cx="313" cy="126" r="28" fill="var(--accent-soft)" stroke="var(--accent)" stroke-width="1.8"/>
+    <g transform="translate(313, 126)"><polygon points="0,-8 7,5 0,2.5 -7,5" fill="none" stroke="var(--accent)" stroke-width="1.5"/></g>
+    <text x="313" y="88" text-anchor="middle" class="f-mono c-accent" font-size="8.6" font-weight="700">02 · CORE</text>
+    <text x="313" y="172" text-anchor="middle" class="f-sans c-accent" font-size="13.5" font-weight="800">Retrieve</text>
+    <text x="313" y="187" text-anchor="middle" class="f-mono c-muted" font-size="8.6">pgvector · GraphRAG</text>
+    
+    <circle pathLength="100" class="ap-ring" style="--d:0.49s" cx="504" cy="126" r="28" fill="var(--sigil-bg)" stroke="var(--g2)" stroke-width="1.2"/>
+    <g transform="translate(504, 126)"><rect x="-6" y="-6" width="12" height="12" rx="2" fill="none" stroke="var(--g1)" stroke-width="1.3"/><line x1="-3" y1="0" x2="3" y2="0" stroke="var(--g1)" stroke-width="1.1"/></g>
+    <text x="504" y="88" text-anchor="middle" class="f-mono c-muted" font-size="8.6" font-weight="600">03</text>
+    <text x="504" y="172" text-anchor="middle" class="f-sans c-ink" font-size="13.5" font-weight="600">Augment</text>
+    <text x="504" y="187" text-anchor="middle" class="f-mono c-muted" font-size="8.6">LLM ontologies</text>
+    
+    <circle pathLength="100" class="ap-ring" style="--d:0.71s" cx="695" cy="126" r="28" fill="var(--sigil-bg)" stroke="var(--g2)" stroke-width="1.2"/>
+    <g transform="translate(695, 126)"><polyline points="-6,3 -2,-4 2,1 6,-5" fill="none" stroke="var(--g2)" stroke-width="1.3" stroke-linejoin="round"/></g>
+    <text x="695" y="88" text-anchor="middle" class="f-mono c-muted" font-size="8.6" font-weight="600">04</text>
+    <text x="695" y="172" text-anchor="middle" class="f-sans c-ink" font-size="13.5" font-weight="600">Reason</text>
+    <text x="695" y="187" text-anchor="middle" class="f-mono c-muted" font-size="8.6">CoT &amp; trade-offs</text>
+    
+    <circle pathLength="100" class="ap-ring" style="--d:0.93s" cx="886" cy="126" r="28" fill="var(--sigil-bg)" stroke="var(--g2)" stroke-width="1.2"/>
+    <g transform="translate(886, 126)"><polyline points="-4,-5 4,0 -4,5" fill="none" stroke="var(--g2)" stroke-width="1.4" stroke-linejoin="round"/></g>
+    <text x="886" y="88" text-anchor="middle" class="f-mono c-muted" font-size="8.6" font-weight="600">05</text>
+    <text x="886" y="172" text-anchor="middle" class="f-sans c-ink" font-size="13.5" font-weight="600">Act</text>
+    <text x="886" y="187" text-anchor="middle" class="f-mono c-muted" font-size="8.6">Rust · APIs · SQL</text>
+    
+    <circle pathLength="100" class="ap-ring" style="--d:1.15s" cx="1077" cy="126" r="28" fill="var(--sigil-bg)" stroke="var(--g2)" stroke-width="1.2"/>
+    <g transform="translate(1077, 126)"><polyline points="-5,0 -1.5,3.5 5.5,-4" fill="none" stroke="var(--g3)" stroke-width="1.4" stroke-linejoin="round"/></g>
+    <text x="1077" y="88" text-anchor="middle" class="f-mono c-muted" font-size="8.6" font-weight="600">06</text>
+    <text x="1077" y="172" text-anchor="middle" class="f-sans c-ink" font-size="13.5" font-weight="600">Evaluate</text>
+    <text x="1077" y="187" text-anchor="middle" class="f-mono c-muted" font-size="8.6">Sentry &amp; CI/CD</text>
+  </g>
+
+  <!-- Concentric U-turn feedback track (echoes Repository Chronicle S-curve!) -->
+  <path d="M 1077 198 A 28 28 0 0 1 1049 226 L 150 226 A 28 28 0 0 1 122 198" stroke="var(--g2)" stroke-width="1.3" fill="none" class="ret-arc"/>
+  <polyline points="117.5,202 122,195 126.5,202" stroke="var(--g2)" stroke-width="1.3" fill="none" stroke-linejoin="round"/>
+  <text x="600" y="246" text-anchor="middle" class="f-mono c-muted" font-size="9">Telemetry · Sentry · PostHog · Evals</text>
+
+  <line x1="26" y1="260" x2="1174" y2="260" class="s-rule" stroke-width="0.9"/>
+</svg>
