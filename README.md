@@ -49,16 +49,6 @@
 
 <br/>
 
-<div align="center">
-  <a href="https://github.com/Harrypatria">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Harrypatria&show_icons=true&hide_border=true&bg_color=00000000&title_color=38BDF8&icon_color=38BDF8&text_color=D4D4D8&include_all_commits=true" />
-      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=Harrypatria&show_icons=true&hide_border=true&bg_color=00000000&title_color=0284C7&icon_color=0284C7&text_color=27272A&include_all_commits=true" />
-      <img src="https://github-readme-stats.vercel.app/api?username=Harrypatria&show_icons=true&hide_border=true&bg_color=00000000&title_color=38BDF8&icon_color=38BDF8&text_color=D4D4D8&include_all_commits=true" alt="GitHub Contribution Stats" height="156" />
-    </picture>
-  </a>
-</div>
-
 <br/>
 
 <div align="center">
