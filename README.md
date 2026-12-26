@@ -1,60 +1,132 @@
 <div align="center">
-  <img src="./assets/hero-banner.svg" alt="Dr. Harry Patria, PhD, PMP, PMI-CPMAI — Principal AI Software Engineer" width="100%" />
+  <a href="https://github.com/Harrypatria/senior-fde">
+    <img src="./assets/hero-banner.svg" alt="Harry Patria — Open-Source AI" width="100%" />
+  </a>
 </div>
 
 <div align="center">
+  <a href="https://github.com/Harrypatria">
+    <img src="https://img.shields.io/github/followers/Harrypatria?style=flat-square&label=Follow&color=0284C7&logo=github" alt="Follow Harrypatria" height="22" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/Harrypatria/senior-fde">
+    <img src="https://img.shields.io/github/stars/Harrypatria/senior-fde?style=flat-square&label=senior-fde&color=18181B&logo=github" alt="Star senior-fde" height="22" />
+  </a>
+  &nbsp;
   <a href="https://github.com/Harrypatria">
     <img src="https://komarev.com/ghpvc/?username=Harrypatria&label=Profile%20Views&color=0284C7&style=flat-square&abbreviated=false" alt="Profile Views" height="22" />
   </a>
   &nbsp;
   <a href="https://convergeni.com/">
-    <img src="https://img.shields.io/badge/Convergeni-EdTech-18181B?style=flat-square" alt="Convergeni" height="22" />
+    <img src="https://img.shields.io/badge/Convergeni-18181B?style=flat-square" alt="Convergeni" height="22" />
   </a>
   &nbsp;
   <a href="https://patriaco.co.uk">
-    <img src="https://img.shields.io/badge/Patria%20%26%20Co.-AI%20Engineering-18181B?style=flat-square" alt="Patria & Co." height="22" />
-  </a>
-  &nbsp;
-  <a href="https://doi.org/10.5281/zenodo.25210594">
-    <img src="https://img.shields.io/badge/Scholar-200%2B%20Citations%20%7C%20h--9-18181B?style=flat-square" alt="Google Scholar Citations" height="22" />
+    <img src="https://img.shields.io/badge/Patria%20%26%20Co.-18181B?style=flat-square" alt="Patria & Co." height="22" />
   </a>
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="./assets/impact-sankey.svg" alt="Sankey Flow: Foundations to Measurable Impact" width="100%" />
+  <a href="https://github.com/Harrypatria?tab=repositories">
+    <img src="./assets/repo-timeline-scurve.svg" alt="Repository Chronicle" width="100%" />
+  </a>
+</div>
+
+<p align="center">
+  <sub>
+    <a href="https://github.com/Harrypatria/senior-fde">senior-fde (149★)</a> ·
+    <a href="https://github.com/Harrypatria/Agentic-AI-Masterclass-Handbook-Usecases-Convergeni">Agentic AI (43★)</a> ·
+    <a href="https://github.com/Harrypatria/Python_MasterClass">Python MC (34★)</a> ·
+    <a href="https://github.com/Harrypatria/Basic-to-Advanced-Optimization-Tutorial-with-PuLP-Python">PuLP (31★)</a> ·
+    <a href="https://github.com/Harrypatria/SQLite_Advanced_Tutorial_Google_Colab">SQLite (28★)</a> ·
+    <a href="https://github.com/Harrypatria/proof-cv">proof-cv (16★)</a> ·
+    <a href="https://github.com/Harrypatria/Awesome-fullstack-prediction-app-">Fullstack (55⑂)</a> ·
+    <a href="https://github.com/Harrypatria?tab=repositories">All 108 →</a>
+  </sub>
+</p>
+
+<br/>
+
+<div align="center">
+  <a href="https://github.com/Harrypatria">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Harrypatria&show_icons=true&hide_border=true&bg_color=00000000&title_color=38BDF8&icon_color=38BDF8&text_color=D4D4D8&include_all_commits=true" />
+      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=Harrypatria&show_icons=true&hide_border=true&bg_color=00000000&title_color=0284C7&icon_color=0284C7&text_color=27272A&include_all_commits=true" />
+      <img src="https://github-readme-stats.vercel.app/api?username=Harrypatria&show_icons=true&hide_border=true&bg_color=00000000&title_color=38BDF8&icon_color=38BDF8&text_color=D4D4D8&include_all_commits=true" alt="GitHub Contribution Stats" height="156" />
+    </picture>
+  </a>
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="./assets/wef-2032-alignment.svg" alt="2008–2032 Horizon Timeline and WEF Fastest-Growing Skills (2027–2032)" width="100%" />
+  <a href="https://github.com/Harrypatria?tab=repositories">
+    <img src="./assets/repo-periodic-table.svg" alt="Periodic Table of Repositories" width="100%" />
+  </a>
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="./assets/leadership-radial.svg" alt="Radial Impact Profile, Education and Certifications" width="100%" />
+  <img src="./assets/impact-sankey.svg" alt="Impact Ledger" width="100%" />
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="./assets/agentic-pipeline.svg" alt="Production Agentic AI Architecture: Zero-Crossing Flow" width="100%" />
+  <img src="./assets/leadership-radial.svg" alt="Scale and Credentials" width="100%" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="./assets/agentic-pipeline.svg" alt="Production Agentic AI" width="100%" />
 </div>
 
 ---
 
+## STACK
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Python-27272A?style=flat-square&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/PyTorch-27272A?style=flat-square&logo=pytorch&logoColor=EE4C2C"/>
+<img src="https://img.shields.io/badge/LangChain-27272A?style=flat-square&logo=langchain&logoColor=white"/>
+<img src="https://img.shields.io/badge/FastAPI-27272A?style=flat-square&logo=fastapi&logoColor=009688"/>
+<img src="https://img.shields.io/badge/React-27272A?style=flat-square&logo=react&logoColor=61DAFB"/>
+<img src="https://img.shields.io/badge/Next.js-27272A?style=flat-square&logo=nextdotjs&logoColor=white"/>
+<img src="https://img.shields.io/badge/Rust-27272A?style=flat-square&logo=rust&logoColor=white"/>
+<img src="https://img.shields.io/badge/Tauri-27272A?style=flat-square&logo=tauri&logoColor=FFC131"/>
+<img src="https://img.shields.io/badge/PostgreSQL-27272A?style=flat-square&logo=postgresql&logoColor=4169E1"/>
+<img src="https://img.shields.io/badge/Azure-27272A?style=flat-square&logo=microsoftazure&logoColor=0078D4"/>
+<img src="https://img.shields.io/badge/AWS-27272A?style=flat-square&logo=amazonaws&logoColor=FF9900"/>
+<img src="https://img.shields.io/badge/Docker-27272A?style=flat-square&logo=docker&logoColor=2496ED"/>
+<img src="https://img.shields.io/badge/Kubernetes-27272A?style=flat-square&logo=kubernetes&logoColor=326CE5"/>
+<img src="https://img.shields.io/badge/R-27272A?style=flat-square&logo=r&logoColor=276DC3"/>
+<img src="https://img.shields.io/badge/Power%20BI-27272A?style=flat-square&logo=powerbi&logoColor=F2C811"/>
+<img src="https://img.shields.io/badge/Tableau-27272A?style=flat-square&logo=tableau&logoColor=E97627"/>
+
+</div>
+
+<br/>
+
 <details>
 <summary><strong>Summary</strong></summary>
 
-| Dimension | Overview |
+| | |
 | :-- | :-- |
-| **Role** | Principal AI Software Engineer · i-Vigilant Technologies in UK |
-| **Ventures** | Founder, CEO and Chief Data and AI at Patria &amp; Co. and Convergeni (100+ projects) |
-| **Impact** | ~80% less effort · -60% retraining · 100+ corporate clients · 2,000+ users trained |
-| **Credentials** | PhD Strathclyde · 2× MSc Distinction · PMP® · PMI-CPMAI® |
+| **Role** | Principal AI Engineer · i-Vigilant (UK) |
+| **Ventures** | Founder, CEO and Chief Data and AI at Patria &amp; Co. and Convergeni |
+| **Impact** | 3,000+ trained · 200+ clients · 300+ use cases |
+| **Credentials** | PhD · 2× MSc (Distinction) · PMP® · PMI-CPMAI® |
+
+<br/>
+
+<div align="center">
+  <img src="./assets/wef-2032-alignment.svg" alt="Career Horizon · WEF 2027–2032" width="100%" />
+</div>
 
 </details>
 
@@ -63,28 +135,17 @@
 
 | Product | Focus | Stack |
 | :-- | :-- | :-- |
-| **[Convergeni](https://convergeni.com/)**<br><sub>Patria &amp; Co.</sub> | Open-access EdTech &amp; AI handbooks | ![React](https://img.shields.io/badge/React-27272A?style=flat-square&logo=react&logoColor=61DAFB) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-27272A?style=flat-square&logo=postgresql&logoColor=4169E1) |
-| **[ScenaLite](https://patriaco.co.uk/software/scenalite)**<br><sub>Patria &amp; Co.</sub> | Scenario planning desktop workbench | ![Rust](https://img.shields.io/badge/Rust-27272A?style=flat-square&logo=rust&logoColor=FFFFFF) ![Tauri](https://img.shields.io/badge/Tauri-27272A?style=flat-square&logo=tauri&logoColor=FFC131) |
-| **[TransformLite](https://patriaco.co.uk/software/transformlite)**<br><sub>Patria &amp; Co.</sub> | Visual analytical computing platform | ![Rust](https://img.shields.io/badge/Rust-27272A?style=flat-square&logo=rust&logoColor=FFFFFF) ![Tauri](https://img.shields.io/badge/Tauri-27272A?style=flat-square&logo=tauri&logoColor=FFC131) |
-| **[Oil Supply Chain GraphRAG](https://patriaco.co.uk)**<br><sub>Energy AI</sub> | Supply chain knowledge graph explorer | <img src="https://img.shields.io/badge/Python-27272A?style=flat-square&logo=python&logoColor=white"/> ![React](https://img.shields.io/badge/React-27272A?style=flat-square&logo=react&logoColor=61DAFB) |
+| **[Convergeni](https://convergeni.com/)**<br><sub>Patria &amp; Co.</sub> | EdTech &amp; AI handbooks | ![React](https://img.shields.io/badge/React-27272A?style=flat-square&logo=react&logoColor=61DAFB) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-27272A?style=flat-square&logo=postgresql&logoColor=4169E1) |
+| **[ScenaLite](https://patriaco.co.uk/software/scenalite)**<br><sub>Patria &amp; Co.</sub> | Scenario workbench | ![Rust](https://img.shields.io/badge/Rust-27272A?style=flat-square&logo=rust&logoColor=FFFFFF) ![Tauri](https://img.shields.io/badge/Tauri-27272A?style=flat-square&logo=tauri&logoColor=FFC131) |
+| **[TransformLite](https://patriaco.co.uk/software/transformlite)**<br><sub>Patria &amp; Co.</sub> | Visual analytics workbench | ![Rust](https://img.shields.io/badge/Rust-27272A?style=flat-square&logo=rust&logoColor=FFFFFF) ![Tauri](https://img.shields.io/badge/Tauri-27272A?style=flat-square&logo=tauri&logoColor=FFC131) |
+| **[Oil Supply Chain GraphRAG](https://patriaco.co.uk)**<br><sub>Energy AI</sub> | Supply chain GraphRAG | <img src="https://img.shields.io/badge/Python-27272A?style=flat-square&logo=python&logoColor=white"/> ![React](https://img.shields.io/badge/React-27272A?style=flat-square&logo=react&logoColor=61DAFB) |
 
 </details>
 
 <details>
-<summary><strong>Impact Snapshot</strong></summary>
+<summary><strong>Handbooks &amp; Citations</strong> (4 DOIs · 200+ citations · h-9)</summary>
 
-| Role | Period | Key Outcome |
-| :-- | :-- | :-- |
-| **i-Vigilant Technologies** · Aberdeen | 2026–Now | GraphRAG for Shell &amp; BP · ~80% less effort · Equinor Brazil win · &lt;1 hr pgvector cutover |
-| **Patria &amp; Co. &amp; Convergeni** | 2021–Now | Founder, CEO and Chief Data and AI · 50+ AI engagements · -60% retraining · -25% infra cost · 300+ pros trained |
-| **Earlier Leadership** | 2008–2024 | Pertamina Group · SKK Migas · Tetra Pak Engineering · RPE-Engineering · 700+ grads · 250+ engineers · 200+ BI dashboards |
-
-</details>
-
-<details>
-<summary><strong>Handbooks &amp; Citations</strong> (4 DOIs · 200+ citations · h-index 9)</summary>
-
-Open access on [convergeni.com](https://convergeni.com/) · Patria, H. &amp; Setiadi, F. (2026).
+Open access on [convergeni.com](https://convergeni.com/).
 
 | Title | |
 | :-- | --: |
@@ -110,30 +171,3 @@ Kurniawan, A., Patria, H., et al. (2022). Feature Selection and Sensitivity Anal
 ```
 
 </details>
-
-
-<br/>
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/Python-27272A?style=flat-square&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/PyTorch-27272A?style=flat-square&logo=pytorch&logoColor=EE4C2C"/>
-<img src="https://img.shields.io/badge/LangChain-27272A?style=flat-square&logo=langchain&logoColor=white"/>
-<img src="https://img.shields.io/badge/FastAPI-27272A?style=flat-square&logo=fastapi&logoColor=009688"/>
-<img src="https://img.shields.io/badge/React-27272A?style=flat-square&logo=react&logoColor=61DAFB"/>
-<img src="https://img.shields.io/badge/Next.js-27272A?style=flat-square&logo=nextdotjs&logoColor=white"/>
-<img src="https://img.shields.io/badge/Rust-27272A?style=flat-square&logo=rust&logoColor=white"/>
-<img src="https://img.shields.io/badge/Tauri-27272A?style=flat-square&logo=tauri&logoColor=FFC131"/>
-<img src="https://img.shields.io/badge/PostgreSQL-27272A?style=flat-square&logo=postgresql&logoColor=4169E1"/>
-<img src="https://img.shields.io/badge/Azure-27272A?style=flat-square&logo=microsoftazure&logoColor=0078D4"/>
-<img src="https://img.shields.io/badge/AWS-27272A?style=flat-square&logo=amazonaws&logoColor=FF9900"/>
-<img src="https://img.shields.io/badge/Docker-27272A?style=flat-square&logo=docker&logoColor=2496ED"/>
-<img src="https://img.shields.io/badge/Kubernetes-27272A?style=flat-square&logo=kubernetes&logoColor=326CE5"/>
-<img src="https://img.shields.io/badge/R-27272A?style=flat-square&logo=r&logoColor=276DC3"/>
-<img src="https://img.shields.io/badge/Power%20BI-27272A?style=flat-square&logo=powerbi&logoColor=F2C811"/>
-<img src="https://img.shields.io/badge/Tableau-27272A?style=flat-square&logo=tableau&logoColor=E97627"/>
-
-</div>
-
-<br/>
-
