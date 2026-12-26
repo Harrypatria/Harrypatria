@@ -51,9 +51,9 @@
 
 | Dimension | Overview |
 | :-- | :-- |
-| **Role** | Principal AI Software Engineer · i-Vigilant UK (Shell, BP, Equinor) |
-| **Ventures** | Founder, CEO and Chief Data and AI at Patria &amp; Co. and Convergeni (50+ projects) |
-| **Impact** | ~80% less effort · -60% retraining · £1M+ tender · 1,250+ trained |
+| **Role** | Principal AI Software Engineer · i-Vigilant Technologies in UK |
+| **Ventures** | Founder, CEO and Chief Data and AI at Patria &amp; Co. and Convergeni (100+ projects) |
+| **Impact** | ~80% less effort · -60% retraining · 100+ corporate clients · 2,000+ users trained |
 | **Credentials** | PhD Strathclyde · 2× MSc Distinction · PMP® · PMI-CPMAI® |
 
 </details>
