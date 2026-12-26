@@ -9,20 +9,24 @@
     <img src="https://img.shields.io/github/followers/Harrypatria?style=flat-square&label=Follow&color=0284C7&logo=github" alt="Follow Harrypatria" height="22" />
   </a>
   &nbsp;
-  <a href="https://github.com/Harrypatria/senior-fde">
-    <img src="https://img.shields.io/github/stars/Harrypatria/senior-fde?style=flat-square&label=senior-fde&color=18181B&logo=github" alt="Star senior-fde" height="22" />
+  <a href="https://github.com/Harrypatria?tab=repositories">
+    <img src="https://img.shields.io/github/stars/Harrypatria?style=flat-square&label=Total%20Stars&color=27272A&logo=github" alt="Total GitHub Stars" height="22" />
   </a>
   &nbsp;
   <a href="https://github.com/Harrypatria">
-    <img src="https://komarev.com/ghpvc/?username=Harrypatria&label=Profile%20Views&color=0284C7&style=flat-square&abbreviated=false" alt="Profile Views" height="22" />
+    <img src="https://komarev.com/ghpvc/?username=Harrypatria&label=Views&color=18181B&style=flat-square&abbreviated=false" alt="Profile Views" height="22" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/Harrypatria/senior-fde">
+    <img src="https://img.shields.io/github/last-commit/Harrypatria/senior-fde?style=flat-square&label=Updated&color=27272A&logo=github" alt="Last Commit" height="22" />
   </a>
   &nbsp;
   <a href="https://convergeni.com/">
-    <img src="https://img.shields.io/badge/Convergeni-18181B?style=flat-square" alt="Convergeni" height="22" />
+    <img src="https://img.shields.io/badge/Convergeni-27272A?style=flat-square" alt="Convergeni" height="22" />
   </a>
   &nbsp;
   <a href="https://patriaco.co.uk">
-    <img src="https://img.shields.io/badge/Patria%20%26%20Co.-18181B?style=flat-square" alt="Patria & Co." height="22" />
+    <img src="https://img.shields.io/badge/Patria%20%26%20Co.-27272A?style=flat-square" alt="Patria & Co." height="22" />
   </a>
 </div>
 
@@ -34,20 +38,39 @@
   </a>
 </div>
 
-<p align="center">
-  <sub>
-    <a href="https://github.com/Harrypatria/senior-fde">senior-fde (149★)</a> ·
-    <a href="https://github.com/Harrypatria/Agentic-AI-Masterclass-Handbook-Usecases-Convergeni">Agentic AI (43★)</a> ·
-    <a href="https://github.com/Harrypatria/Python_MasterClass">Python MC (34★)</a> ·
-    <a href="https://github.com/Harrypatria/Basic-to-Advanced-Optimization-Tutorial-with-PuLP-Python">PuLP (31★)</a> ·
-    <a href="https://github.com/Harrypatria/SQLite_Advanced_Tutorial_Google_Colab">SQLite (28★)</a> ·
-    <a href="https://github.com/Harrypatria/proof-cv">proof-cv (16★)</a> ·
-    <a href="https://github.com/Harrypatria/Awesome-fullstack-prediction-app-">Fullstack (55⑂)</a> ·
-    <a href="https://github.com/Harrypatria?tab=repositories">All 108 →</a>
-  </sub>
-</p>
-
-<br/>
+<div align="center">
+  <a href="https://github.com/Harrypatria/senior-fde">
+    <img src="https://img.shields.io/github/stars/Harrypatria/senior-fde?style=flat-square&label=senior-fde&color=0284C7&logo=github" alt="senior-fde stars" height="22" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/Harrypatria/Agentic-AI-Masterclass-Handbook-Usecases-Convergeni">
+    <img src="https://img.shields.io/github/stars/Harrypatria/Agentic-AI-Masterclass-Handbook-Usecases-Convergeni?style=flat-square&label=Agentic%20AI&color=27272A&logo=github" alt="Agentic AI stars" height="22" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/Harrypatria/Python_MasterClass">
+    <img src="https://img.shields.io/github/stars/Harrypatria/Python_MasterClass?style=flat-square&label=Python%20MC&color=27272A&logo=github" alt="Python MC stars" height="22" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/Harrypatria/Basic-to-Advanced-Optimization-Tutorial-with-PuLP-Python">
+    <img src="https://img.shields.io/github/stars/Harrypatria/Basic-to-Advanced-Optimization-Tutorial-with-PuLP-Python?style=flat-square&label=PuLP&color=27272A&logo=github" alt="PuLP stars" height="22" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/Harrypatria/SQLite_Advanced_Tutorial_Google_Colab">
+    <img src="https://img.shields.io/github/stars/Harrypatria/SQLite_Advanced_Tutorial_Google_Colab?style=flat-square&label=SQLite&color=27272A&logo=github" alt="SQLite stars" height="22" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/Harrypatria/proof-cv">
+    <img src="https://img.shields.io/github/stars/Harrypatria/proof-cv?style=flat-square&label=proof-cv&color=27272A&logo=github" alt="proof-cv stars" height="22" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/Harrypatria/Awesome-fullstack-prediction-app-">
+    <img src="https://img.shields.io/github/forks/Harrypatria/Awesome-fullstack-prediction-app-?style=flat-square&label=Fullstack&color=27272A&logo=github" alt="Fullstack forks" height="22" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/Harrypatria?tab=repositories">
+    <img src="https://img.shields.io/badge/All%20Repos-%E2%86%92-27272A?style=flat-square" alt="All Repositories" height="22" />
+  </a>
+</div>
 
 <br/>
 
