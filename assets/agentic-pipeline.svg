@@ -1,0 +1,161 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 256" width="1200" height="256" fill="none" role="img" aria-labelledby="ap-t ap-d">
+  <title id="ap-t">Production Agentic AI Architecture: Intent to Evaluate</title>
+  <desc id="ap-d">Zero-crossing Gestalt monochrome architecture diagram highlighting the GraphRAG retrieval core with unobstructed gap-only connectors and return loop.</desc>
+  <defs>
+    <style>
+      :root {
+        --ink: #F4F4F5;
+        --ink-2: #D4D4D8;
+        --muted: #A1A1AA;
+        --rule: rgba(161, 161, 170, 0.22);
+        --card-stroke: rgba(161, 161, 170, 0.24);
+        --g-line: #71717A;
+        --accent: #38BDF8;
+      }
+      @media (prefers-color-scheme: light) {
+        :root {
+          --ink: #09090B;
+          --ink-2: #27272A;
+          --muted: #52525B;
+          --rule: rgba(24, 24, 27, 0.14);
+          --card-stroke: rgba(24, 24, 27, 0.14);
+          --g-line: #71717A;
+          --accent: #0284C7;
+        }
+      }
+      .f-sans { font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif; }
+      .f-mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace; }
+      .c-ink { fill: var(--ink); }
+      .c-ink2 { fill: var(--ink-2); }
+      .c-muted { fill: var(--muted); }
+      .c-accent { fill: var(--accent); }
+      .s-rule { stroke: var(--rule); }
+      .s-card { stroke: var(--card-stroke); }
+
+      /* Single calm accent highlight sweep sequentially across stages */
+      .hi { opacity: 0; animation: pulseStage 6s ease-in-out infinite; }
+      .h1 { animation-delay: 0s; }
+      .h2 { animation-delay: 1s; }
+      .h3 { animation-delay: 2s; }
+      .h4 { animation-delay: 3s; }
+      .h5 { animation-delay: 4s; }
+      .h6 { animation-delay: 5s; }
+      @keyframes pulseStage {
+        0%, 24%, 100% { opacity: 0; }
+        10% { opacity: 1; }
+      }
+
+      .gap-dot { opacity: 0; animation: gapBeat 6s ease-in-out infinite; }
+      .g1 { animation-delay: 0.6s; }
+      .g2 { animation-delay: 1.6s; }
+      .g3 { animation-delay: 2.6s; }
+      .g4 { animation-delay: 3.6s; }
+      .g5 { animation-delay: 4.6s; }
+      @keyframes gapBeat {
+        0%, 100% { opacity: 0; transform: translateX(-5px); }
+        6%, 14% { opacity: 1; }
+        20% { opacity: 0; transform: translateX(5px); }
+      }
+
+      .ret-dash { stroke-dasharray: 6 6; animation: march 2.4s linear infinite; }
+      @keyframes march { to { stroke-dashoffset: -12; } }
+
+      @media (prefers-reduced-motion: reduce) {
+        .hi, .gap-dot, .ret-dash { animation: none !important; }
+        .hi { opacity: 0 !important; }
+        .gap-dot { opacity: 0 !important; }
+      }
+    </style>
+  </defs>
+
+  <!-- Header -->
+  <g transform="translate(24, 28)">
+    <text x="0" y="0" class="f-sans c-ink" font-size="20" font-weight="700" letter-spacing="-0.02em">Production Agentic AI Architecture</text>
+    <text x="1152" y="0" text-anchor="end" class="f-mono c-muted" font-size="11">ZERO-CROSSING · MONOCHROME FLOW</text>
+    <line x1="0" y1="14" x2="1152" y2="14" class="s-rule" stroke-width="1"/>
+  </g>
+
+  <!-- Gap-only connectors -->
+  <g stroke-width="1.4" stroke-linecap="round">
+    <line x1="191" y1="124" x2="212" y2="124" stroke="var(--g-line)"/>
+    <polyline points="208,119.5 214,124 208,128.5" stroke="var(--g-line)" fill="none" stroke-linejoin="round"/>
+    <circle cx="203" cy="124" r="2.6" fill="var(--accent)" class="gap-dot g1"/>
+
+    <line x1="388" y1="124" x2="409" y2="124" stroke="var(--g-line)"/>
+    <polyline points="405,119.5 411,124 405,128.5" stroke="var(--g-line)" fill="none" stroke-linejoin="round"/>
+    <circle cx="400" cy="124" r="2.6" fill="var(--accent)" class="gap-dot g2"/>
+
+    <line x1="585" y1="124" x2="606" y2="124" stroke="var(--g-line)"/>
+    <polyline points="602,119.5 608,124 602,128.5" stroke="var(--g-line)" fill="none" stroke-linejoin="round"/>
+    <circle cx="597" cy="124" r="2.6" fill="var(--accent)" class="gap-dot g3"/>
+
+    <line x1="782" y1="124" x2="803" y2="124" stroke="var(--g-line)"/>
+    <polyline points="799,119.5 805,124 799,128.5" stroke="var(--g-line)" fill="none" stroke-linejoin="round"/>
+    <circle cx="794" cy="124" r="2.6" fill="var(--accent)" class="gap-dot g4"/>
+
+    <line x1="979" y1="124" x2="1000" y2="124" stroke="var(--g-line)"/>
+    <polyline points="996,119.5 1002,124 996,128.5" stroke="var(--g-line)" fill="none" stroke-linejoin="round"/>
+    <circle cx="991" cy="124" r="2.6" fill="var(--accent)" class="gap-dot g5"/>
+  </g>
+
+  <!-- 6 Unobstructed Stage Cards — Only 02 Retrieve (GraphRAG Core) permanently highlighted -->
+  <g transform="translate(24, 72)">
+    <rect width="164" height="104" rx="10" class="s-card" stroke-width="1.2"/>
+    <rect class="hi h1" width="164" height="104" rx="10" stroke="var(--accent)" stroke-width="1.5"/>
+    <text x="16" y="28" class="f-mono c-muted" font-size="10.5" font-weight="600">01</text>
+    <text x="16" y="60" class="f-sans c-ink2" font-size="17" font-weight="600">Intent</text>
+    <text x="16" y="81" class="f-mono c-muted" font-size="9.5">Telemetry &amp; goals</text>
+  </g>
+
+  <!-- KEY HIGHLIGHT STAGE: 02 Retrieve (GraphRAG Core) -->
+  <g transform="translate(221, 72)">
+    <rect width="164" height="104" rx="10" stroke="var(--accent)" stroke-width="1.6"/>
+    <line x1="16" y1="0.75" x2="148" y2="0.75" stroke="var(--accent)" stroke-width="2.5"/>
+    <text x="16" y="28" class="f-mono c-accent" font-size="10.5" font-weight="700">02 · CORE</text>
+    <text x="16" y="60" class="f-sans c-ink" font-size="17" font-weight="700">Retrieve</text>
+    <text x="16" y="81" class="f-mono c-accent" font-size="9.5">pgvector &amp; GraphRAG</text>
+  </g>
+
+  <g transform="translate(418, 72)">
+    <rect width="164" height="104" rx="10" class="s-card" stroke-width="1.2"/>
+    <rect class="hi h3" width="164" height="104" rx="10" stroke="var(--accent)" stroke-width="1.5"/>
+    <text x="16" y="28" class="f-mono c-muted" font-size="10.5" font-weight="600">03</text>
+    <text x="16" y="60" class="f-sans c-ink2" font-size="17" font-weight="600">Augment</text>
+    <text x="16" y="81" class="f-mono c-muted" font-size="9.5">LLM ontologies</text>
+  </g>
+
+  <g transform="translate(615, 72)">
+    <rect width="164" height="104" rx="10" class="s-card" stroke-width="1.2"/>
+    <rect class="hi h4" width="164" height="104" rx="10" stroke="var(--accent)" stroke-width="1.5"/>
+    <text x="16" y="28" class="f-mono c-muted" font-size="10.5" font-weight="600">04</text>
+    <text x="16" y="60" class="f-sans c-ink2" font-size="17" font-weight="600">Reason</text>
+    <text x="16" y="81" class="f-mono c-muted" font-size="9.5">CoT &amp; trade-offs</text>
+  </g>
+
+  <g transform="translate(812, 72)">
+    <rect width="164" height="104" rx="10" class="s-card" stroke-width="1.2"/>
+    <rect class="hi h5" width="164" height="104" rx="10" stroke="var(--accent)" stroke-width="1.5"/>
+    <text x="16" y="28" class="f-mono c-muted" font-size="10.5" font-weight="600">05</text>
+    <text x="16" y="60" class="f-sans c-ink2" font-size="17" font-weight="600">Act</text>
+    <text x="16" y="81" class="f-mono c-muted" font-size="9.5">Rust · APIs · SQL</text>
+  </g>
+
+  <g transform="translate(1009, 72)">
+    <rect width="164" height="104" rx="10" class="s-card" stroke-width="1.2"/>
+    <rect class="hi h6" width="164" height="104" rx="10" stroke="var(--accent)" stroke-width="1.5"/>
+    <text x="16" y="28" class="f-mono c-muted" font-size="10.5" font-weight="600">06</text>
+    <text x="16" y="60" class="f-sans c-ink2" font-size="17" font-weight="600">Evaluate</text>
+    <text x="16" y="81" class="f-mono c-muted" font-size="9.5">Sentry &amp; CI/CD</text>
+  </g>
+
+  <!-- Unobstructed Bottom Return Loop -->
+  <path d="M 1091 179 L 1091 214 Q 1091 224 1081 224 L 116 224 Q 106 224 106 214 L 106 184"
+        stroke="var(--g-line)" stroke-width="1.3" class="ret-dash" fill="none"/>
+  <polyline points="101.5,187 106,180 110.5,187" stroke="var(--g-line)" stroke-width="1.3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+
+  <circle r="3" fill="var(--accent)">
+    <animateMotion dur="5.2s" repeatCount="indefinite" path="M 1091 179 L 1091 214 Q 1091 224 1081 224 L 116 224 Q 106 224 106 214 L 106 184"/>
+  </circle>
+
+  <text x="600" y="244" text-anchor="middle" class="f-mono c-muted" font-size="10">Continuous telemetry · Sentry · PostHog · automated evals</text>
+</svg>
