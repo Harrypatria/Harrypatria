@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 396" width="1200" height="396" fill="none" role="img" aria-labelledby="sk-t sk-d">
+  <title id="sk-t">IMPACT LEDGER — Foundations to Measurable Outcomes</title>
+  <desc id="sk-d">Editorial Sankey ribbon diagram styled to match Repository Chronicle, linking Energy, Research, Enterprise, and Software foundations to 300+ use cases, 200+ clients, and 3,000+ trained users.</desc>
+  <defs>
+    <style>
+      :root {
+        --ink: #F4F4F5; --ink-2: #D4D4D8; --muted: #A1A1AA;
+        --rule: rgba(161,161,170,0.22); --track: rgba(161,161,170,0.14);
+        --node-bg: #0D1117; --sigil-bg: rgba(161,161,170,0.06);
+        --g1: #D4D4D8; --g2: #A1A1AA; --g3: #71717A; --g4: #52525B;
+        --accent: #38BDF8; --accent-soft: rgba(56,189,248,0.11);
+      }
+      @media (prefers-color-scheme: light) {
+        :root {
+          --ink: #09090B; --ink-2: #27272A; --muted: #52525B;
+          --rule: rgba(24,24,27,0.14); --track: rgba(24,24,27,0.08);
+          --node-bg: #FFFFFF; --sigil-bg: rgba(24,24,27,0.04);
+          --g1: #27272A; --g2: #52525B; --g3: #71717A; --g4: #A1A1AA;
+          --accent: #0284C7; --accent-soft: rgba(2,132,199,0.09);
+        }
+      }
+      .f-sans { font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif; }
+      .f-mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace; }
+      .c-ink { fill: var(--ink); } .c-ink2 { fill: var(--ink-2); }
+      .c-muted { fill: var(--muted); } .c-accent { fill: var(--accent); }
+      .s-rule { stroke: var(--rule); }
+      .svg-link { cursor: pointer; text-decoration: none; }
+      .svg-link:hover rect.btn-rect { stroke: var(--accent); }
+      .hero-dot { animation: dotPulse 3.2s ease-in-out infinite; }
+      .track-flagship { animation: flagPulse 4.2s ease-in-out infinite; }
+      @keyframes dotPulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.32; } }
+      @keyframes flagPulse { 0%, 100% { stroke-opacity: 0.96; } 50% { stroke-opacity: 0.62; } }
+      @media (prefers-reduced-motion: reduce) {
+        .hero-dot, .track-flagship { animation: none !important; opacity: 1 !important; stroke-opacity: 0.96 !important; }
+      }
+      .rib-grey { fill: none; stroke: var(--g3); stroke-opacity: 0.16; }
+      .rib-acc { fill: none; stroke: var(--accent); stroke-opacity: 0.36; animation: ribGlow 5.2s ease-in-out infinite; }
+      @keyframes ribGlow { 0%, 100% { stroke-opacity: 0.28; } 50% { stroke-opacity: 0.46; } }
+      @media (prefers-reduced-motion: reduce) { .rib-acc { animation: none !important; stroke-opacity: 0.36 !important; } }
+    </style>
+  </defs>
+
+  <!-- Unified All-Caps Editorial Header -->
+  <g transform="translate(26, 36)">
+    <text x="0" y="0" class="f-sans c-ink" font-size="24" font-weight="800" letter-spacing="-0.03em">IMPACT LEDGER</text>
+    <text x="1148" y="-3" text-anchor="end" class="f-mono c-muted" font-size="9.8">SANKEY FLOW · 01 FOUNDATIONS → 02 PLATFORMS → 03 OUTCOMES</text>
+    <line x1="0" y1="14" x2="1148" y2="14" class="s-rule" stroke-width="1"/>
+  </g>
+
+  <g class="f-mono c-muted" font-size="9" font-weight="600" letter-spacing="0.06em">
+    <text x="26" y="72">01 · FOUNDATIONS</text>
+    <text x="530" y="72" text-anchor="middle">02 · PLATFORMS</text>
+    <text x="1174" y="72" text-anchor="end">03 · VERIFIED OUTCOMES</text>
+  </g>
+
+  <!-- Ribbons (monochrome zinc + ONE sky-blue flagship flow) -->
+  <g>
+    <path d="M 226 132 C 350 132, 356 214, 466 214" stroke-width="18" class="rib-grey"/>
+    <path d="M 226 174 C 350 174, 356 142, 466 142" stroke-width="22" class="rib-grey"/>
+    <path d="M 226 196 C 350 196, 356 312, 466 312" stroke-width="18" class="rib-grey"/>
+    <path d="M 226 250 C 350 250, 356 238, 466 238" stroke-width="26" class="rib-grey"/>
+    <path d="M 226 272 C 350 272, 356 332, 466 332" stroke-width="12" class="rib-grey"/>
+    <path d="M 226 312 C 350 312, 356 162, 466 162" stroke-width="16" class="rib-grey"/>
+    <path d="M 226 330 C 350 330, 356 260, 466 260" stroke-width="14" class="rib-grey"/>
+    <path d="M 226 344 C 350 344, 356 348, 466 348" stroke-width="22" class="rib-grey"/>
+
+    <path d="M 594 152 C 742 152, 748 182, 886 182" stroke-width="28" class="rib-grey"/>
+    <path d="M 594 216 C 742 216, 748 204, 886 204" stroke-width="18" class="rib-grey"/>
+    <path d="M 594 242 C 742 242, 748 256, 886 256" stroke-width="34" class="rib-grey"/>
+    <path d="M 594 310 C 742 310, 748 278, 886 278" stroke-width="14" class="rib-grey"/>
+    <path d="M 594 334 C 742 334, 748 332, 886 332" stroke-width="40" class="rib-grey"/>
+
+    <!-- Single Flagship Highlight Path -->
+    <path d="M 226 108 C 350 108, 356 114, 466 114" stroke-width="26" class="rib-acc"/>
+    <path d="M 594 118 C 742 118, 748 114, 886 114" stroke-width="34" class="rib-acc"/>
+  </g>
+
+  <!-- Left Foundation Nodes -->
+  <g>
+    <rect x="218" y="92" width="8" height="52" rx="2" fill="var(--accent)"/>
+    <text x="206" y="114" text-anchor="end" class="f-sans c-ink" font-size="12.5" font-weight="700">Energy &amp; Subsurface</text>
+    <text x="206" y="131" text-anchor="end" class="f-mono c-muted" font-size="9.4">SKK Migas · Pertamina Group</text>
+
+    <rect x="218" y="160" width="8" height="52" rx="2" fill="var(--g1)"/>
+    <text x="206" y="182" text-anchor="end" class="f-sans c-ink2" font-size="12.5" font-weight="600">Academic Research</text>
+    <text x="206" y="199" text-anchor="end" class="f-mono c-muted" font-size="9.4">Strathclyde · Imperial · Newcastle</text>
+
+    <rect x="218" y="230" width="8" height="52" rx="2" fill="var(--g2)"/>
+    <text x="206" y="252" text-anchor="end" class="f-sans c-ink2" font-size="12.5" font-weight="600">Enterprise &amp; Industry</text>
+    <text x="206" y="269" text-anchor="end" class="f-mono c-muted" font-size="9.2">Tetra Pak Engineering · RPE-Eng.</text>
+
+    <rect x="218" y="300" width="8" height="54" rx="2" fill="var(--g3)"/>
+    <text x="206" y="323" text-anchor="end" class="f-sans c-ink2" font-size="12.5" font-weight="600">Software &amp; Systems</text>
+    <text x="206" y="340" text-anchor="end" class="f-mono c-muted" font-size="9.4">Python · Rust · Tauri · pgvector</text>
+  </g>
+
+  <!-- Center Platform Sigil Hubs -->
+  <g>
+    <rect x="466" y="98" width="128" height="74" rx="8" fill="var(--accent-soft)" stroke="var(--accent)" stroke-width="1.5"/>
+    <circle cx="530" cy="116" r="10" fill="none" stroke="var(--accent)" stroke-width="1.2"/>
+    <polygon points="530,111 535,119 530,117.5 525,119" fill="none" stroke="var(--accent)" stroke-width="1.1"/>
+    <text x="530" y="142" text-anchor="middle" class="f-sans c-ink" font-size="12" font-weight="700">Agentic AI</text>
+    <text x="530" y="158" text-anchor="middle" class="f-mono c-accent" font-size="8.8">&amp; GraphRAG</text>
+
+    <rect x="466" y="200" width="128" height="70" rx="8" fill="var(--sigil-bg)" stroke="var(--g2)" stroke-width="1.1"/>
+    <circle cx="530" cy="218" r="9.5" fill="none" stroke="var(--g1)" stroke-width="1.1"/>
+    <rect x="526" y="214" width="8" height="8" rx="1.2" fill="none" stroke="var(--g1)" stroke-width="1"/>
+    <text x="530" y="242" text-anchor="middle" class="f-sans c-ink2" font-size="12" font-weight="600">Patria &amp; Co.</text>
+    <text x="530" y="257" text-anchor="middle" class="f-mono c-muted" font-size="8.5">CEO · Chief Data &amp; AI</text>
+
+    <rect x="466" y="298" width="128" height="62" rx="8" fill="var(--sigil-bg)" stroke="var(--g3)" stroke-width="1.1"/>
+    <text x="530" y="325" text-anchor="middle" class="f-sans c-ink2" font-size="12" font-weight="600">Convergeni</text>
+    <text x="530" y="341" text-anchor="middle" class="f-mono c-muted" font-size="8.5">Founder · EdTech &amp; AI</text>
+  </g>
+
+  <!-- Right Outcome Nodes (filled dot = active primary metric) -->
+  <g>
+    <rect x="886" y="94" width="8" height="46" rx="2" fill="var(--accent)"/>
+    <circle cx="908" cy="109" r="3.6" fill="var(--accent)" class="hero-dot"/>
+    <text x="920" y="114" class="f-sans c-accent" font-size="14" font-weight="800">300+ Data &amp; AI Use Cases</text>
+    <text x="920" y="131" class="f-mono c-muted" font-size="9.4">Strategy &amp; scenario planning</text>
+
+    <rect x="886" y="164" width="8" height="48" rx="2" fill="var(--g1)"/>
+    <circle cx="908" cy="179" r="3.2" fill="var(--g1)"/>
+    <text x="920" y="184" class="f-sans c-ink2" font-size="14" font-weight="600">60% Faster Retraining</text>
+    <text x="920" y="201" class="f-mono c-muted" font-size="9.4">-25% infra · &lt;1 hr DB cutover</text>
+
+    <rect x="886" y="236" width="8" height="50" rx="2" fill="var(--g2)"/>
+    <circle cx="908" cy="251" r="3.2" fill="var(--g2)"/>
+    <text x="920" y="256" class="f-sans c-ink2" font-size="14" font-weight="600">200+ Corporate Clients</text>
+    <text x="920" y="273" class="f-mono c-muted" font-size="9.4">Advisory &amp; production delivery</text>
+
+    <rect x="886" y="308" width="8" height="48" rx="2" fill="var(--g3)"/>
+    <circle cx="908" cy="323" r="3.2" fill="var(--g3)"/>
+    <text x="920" y="328" class="f-sans c-ink2" font-size="14" font-weight="600">3,000+ Users Trained</text>
+    <text x="920" y="345" class="f-mono c-muted" font-size="9.4">Workshops, handbooks &amp; labs</text>
+  </g>
+
+  <line x1="26" y1="380" x2="1174" y2="380" class="s-rule" stroke-width="0.9"/>
+</svg>
