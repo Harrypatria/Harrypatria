@@ -151,7 +151,7 @@
 | **[Convergeni](https://convergeni.com/)**<br><sub>Patria &amp; Co.</sub> | EdTech &amp; AI handbooks | ![React](https://img.shields.io/badge/React-27272A?style=flat-square&logo=react&logoColor=61DAFB) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-27272A?style=flat-square&logo=postgresql&logoColor=4169E1) |
 | **[ScenaLite](https://patriaco.co.uk/software/scenalite)**<br><sub>Patria &amp; Co.</sub> | Scenario workbench | ![Rust](https://img.shields.io/badge/Rust-27272A?style=flat-square&logo=rust&logoColor=FFFFFF) ![Tauri](https://img.shields.io/badge/Tauri-27272A?style=flat-square&logo=tauri&logoColor=FFC131) |
 | **[TransformLite](https://patriaco.co.uk/software/transformlite)**<br><sub>Patria &amp; Co.</sub> | Visual analytics workbench | ![Rust](https://img.shields.io/badge/Rust-27272A?style=flat-square&logo=rust&logoColor=FFFFFF) ![Tauri](https://img.shields.io/badge/Tauri-27272A?style=flat-square&logo=tauri&logoColor=FFC131) |
-| **[Oil Supply Chain GraphRAG]([[https://patriaco.co.uk](https://graphrag.patriaco.co.uk/)](https://graphrag.patriaco.co.uk/))**<br><sub>Energy AI</sub> | Supply chain GraphRAG | <img src="https://img.shields.io/badge/Python-27272A?style=flat-square&logo=python&logoColor=white"/> ![React](https://img.shields.io/badge/React-27272A?style=flat-square&logo=react&logoColor=61DAFB) |
+| **[Oil Supply Chain GraphRAG]([https://graphrag.patriaco.co.uk/](https://graphrag.patriaco.co.uk/))**<br><sub>Energy AI</sub> | Supply chain GraphRAG | <img src="https://img.shields.io/badge/Python-27272A?style=flat-square&logo=python&logoColor=white"/> ![React](https://img.shields.io/badge/React-27272A?style=flat-square&logo=react&logoColor=61DAFB) |
 
 </details>
 
