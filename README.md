@@ -9,10 +9,6 @@
     <img src="https://img.shields.io/github/followers/Harrypatria?style=flat-square&label=Follow&color=0284C7&logo=github" alt="Follow Harrypatria" height="22" />
   </a>
   &nbsp;
-  <a href="https://github.com/Harrypatria?tab=repositories">
-    <img src="https://img.shields.io/github/stars/Harrypatria?style=flat-square&label=Total%20Stars&color=27272A&logo=github" alt="Total GitHub Stars" height="22" />
-  </a>
-  &nbsp;
   <a href="https://github.com/Harrypatria">
     <img src="https://komarev.com/ghpvc/?username=Harrypatria&label=Views&color=18181B&style=flat-square&abbreviated=false" alt="Profile Views" height="22" />
   </a>
@@ -41,10 +37,6 @@
 <div align="center">
   <a href="https://github.com/Harrypatria/senior-fde">
     <img src="https://img.shields.io/github/stars/Harrypatria/senior-fde?style=flat-square&label=senior-fde&color=0284C7&logo=github" alt="senior-fde stars" height="22" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/Harrypatria/Agentic-AI-Masterclass-Handbook-Usecases-Convergeni">
-    <img src="https://img.shields.io/github/stars/Harrypatria/Agentic-AI-Masterclass-Handbook-Usecases-Convergeni?style=flat-square&label=Agentic%20AI&color=27272A&logo=github" alt="Agentic AI stars" height="22" />
   </a>
   &nbsp;
   <a href="https://github.com/Harrypatria/Python_MasterClass">
