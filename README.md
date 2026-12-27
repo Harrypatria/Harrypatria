@@ -13,10 +13,6 @@
     <img src="https://komarev.com/ghpvc/?username=Harrypatria&label=Views&color=18181B&style=flat-square&abbreviated=false" alt="Profile Views" height="22" />
   </a>
   &nbsp;
-  <a href="https://github.com/Harrypatria/senior-fde">
-    <img src="https://img.shields.io/github/last-commit/Harrypatria/senior-fde?style=flat-square&label=Updated&color=27272A&logo=github" alt="Last Commit" height="22" />
-  </a>
-  &nbsp;
   <a href="https://convergeni.com/">
     <img src="https://img.shields.io/badge/Convergeni-27272A?style=flat-square" alt="Convergeni" height="22" />
   </a>
